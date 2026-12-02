@@ -5,6 +5,64 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cássio's Hotel Itaberaí | Conforto & Atendimento 24h na GO-070</title>
     <meta name="description" content="Hospedagem confortável, tranquila e prática em Itaberaí–GO. Atendimento 24 horas, café da manhã incluso, suítes climatizadas com ar-condicionado e Wi-Fi.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0F172A">
+    <link rel="canonical" href="https://skrema.github.io/cassios-hotel/">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F172A'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='26' fill='%23F59E0B'%3ECH%3C/text%3E%3C/svg%3E">
+
+    <!-- Open Graph / WhatsApp / Redes Sociais -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Cássio's Hotel Itaberaí">
+    <meta property="og:title" content="Cássio's Hotel Itaberaí | Conforto & Atendimento 24h na GO-070">
+    <meta property="og:description" content="Hospedagem confortável e prática em Itaberaí–GO. Recepção 24h, café da manhã colonial incluso, ar-condicionado e Wi-Fi rápido.">
+    <meta property="og:url" content="https://skrema.github.io/cassios-hotel/">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Cássio's Hotel Itaberaí | Conforto & Atendimento 24h na GO-070">
+    <meta name="twitter:description" content="Hospedagem confortável e prática em Itaberaí–GO. Recepção 24h, café da manhã incluso, suítes climatizadas e Wi-Fi.">
+
+    <!-- Dados Estruturados (SEO Local - Hotel) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Hotel",
+        "name": "Cássio's Hotel Itaberaí",
+        "description": "Hospedagem confortável, tranquila e prática na GO-070 em Itaberaí–GO. Atendimento 24 horas, café da manhã incluso, suítes climatizadas e Wi-Fi.",
+        "url": "https://skrema.github.io/cassios-hotel/",
+        "telephone": "+55-62-99685-6067",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "GO-070, Esquina com Rua C, Quadra 01, Lote 01",
+            "addressLocality": "Itaberaí",
+            "addressRegion": "GO",
+            "addressCountry": "BR"
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "00:00",
+            "closes": "23:59"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.3",
+            "reviewCount": "133"
+        },
+        "amenityFeature": [
+            { "@type": "LocationFeatureSpecification", "name": "Recepção 24 horas", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Café da manhã incluso", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Ar-condicionado", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Wi-Fi gratuito", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Serviço de lavanderia", "value": true }
+        ],
+        "sameAs": [
+            "https://www.instagram.com/cassioshotelitaberai/",
+            "https://www.facebook.com/people/Cassios-Hotel-Itaberai/100087568930781/"
+        ]
+    }
+    </script>
     
     <!-- Google Fonts: Plus Jakarta Sans & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -97,6 +155,26 @@
             filter: invert(1);
             cursor: pointer;
             opacity: 0.8;
+        }
+
+        /* Scroll Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
         }
     </style>
 </head>
@@ -199,7 +277,7 @@
         </header>
 
         <!-- 2. COMODIDADES E SERVIÇOS -->
-        <section id="comodidades" class="space-y-4">
+        <section id="comodidades" class="space-y-4 reveal">
             <div class="flex flex-col sm:flex-row sm:items-end justify-between px-1">
                 <div>
                     <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Estrutura & Conforto</span>
@@ -280,7 +358,7 @@
         </section>
 
         <!-- 3. CATEGORIAS DE SUÍTES -->
-        <section id="suites" class="space-y-4">
+        <section id="suites" class="space-y-4 reveal">
             <div class="px-1">
                 <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Acomodações</span>
                 <h2 class="font-display font-bold text-2xl sm:text-3xl text-linen mt-0.5">Escolha sua Suíte</h2>
@@ -378,7 +456,7 @@
         </section>
 
         <!-- 4. SIMULADOR RÁPIDO DE RESERVA / MENSAGEM AUTOMÁTICA WHATSAPP -->
-        <section id="simulador" class="glass-panel rounded-3xl p-6 sm:p-8 border border-amber-500/25 relative overflow-hidden">
+        <section id="simulador" class="glass-panel rounded-3xl p-6 sm:p-8 border border-amber-500/25 relative overflow-hidden reveal">
             <div class="max-w-3xl mx-auto">
                 <div class="text-center mb-6">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-500/15 text-amber-400 mb-2">
@@ -388,7 +466,7 @@
                     <p class="text-sm text-warmgray mt-1">Preencha os dados abaixo para gerar sua solicitação pronta direto no WhatsApp da recepção.</p>
                 </div>
 
-                <form id="bookingForm" class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+                <form id="bookingForm" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
                     <!-- Tipo de Suíte -->
                     <div>
                         <label for="suiteType" class="block text-xs font-semibold uppercase tracking-wider text-warmgray mb-2">
@@ -408,6 +486,19 @@
                             Data de Check-in
                         </label>
                         <input type="date" id="checkinDate" class="glass-input w-full rounded-xl px-4 py-3 text-sm font-medium">
+                    </div>
+
+                    <!-- Quantidade de Diárias -->
+                    <div>
+                        <label for="nightsCount" class="block text-xs font-semibold uppercase tracking-wider text-warmgray mb-2">
+                            Diárias
+                        </label>
+                        <select id="nightsCount" class="glass-input w-full rounded-xl px-4 py-3 text-sm font-medium">
+                            <option value="1 diária" selected>1 Diária</option>
+                            <option value="2 diárias">2 Diárias</option>
+                            <option value="3 diárias">3 Diárias</option>
+                            <option value="4 ou mais diárias">4+ Diárias</option>
+                        </select>
                     </div>
 
                     <!-- Número de Hóspedes -->
@@ -450,7 +541,7 @@
         </section>
 
         <!-- 5. LOCALIZAÇÃO, CONTATO & REDES SOCIAIS -->
-        <footer id="localizacao" class="glass-panel rounded-3xl p-6 sm:p-8 space-y-6">
+        <footer id="localizacao" class="glass-panel rounded-3xl p-6 sm:p-8 space-y-6 reveal">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
                 <!-- Address & Phone Details -->
                 <div class="space-y-4">
@@ -465,9 +556,14 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                             </svg>
-                            <p class="leading-relaxed">
-                                <strong>Endereço:</strong> GO-070, Esquina com Rua C, Quadra 01, Lote 01, Itaberaí – GO
-                            </p>
+                            <div>
+                                <p class="leading-relaxed">
+                                    <strong>Endereço:</strong> GO-070, Esquina com Rua C, Quadra 01, Lote 01, Itaberaí – GO
+                                </p>
+                                <button type="button" id="copyAddressBtn" class="mt-1 text-xs text-amber-400 hover:underline font-medium">
+                                    Copiar endereço
+                                </button>
+                            </div>
                         </div>
 
                         <div class="flex items-center gap-3">
@@ -541,7 +637,10 @@
        target="_blank"
        rel="noopener noreferrer"
        aria-label="Falar no WhatsApp"
-       class="fixed bottom-5 right-5 z-50 bg-whatsapp-500 hover:bg-whatsapp-600 text-navy-950 p-4 rounded-full shadow-2xl shadow-whatsapp-500/40 transition-transform duration-200 hover:scale-110 active:scale-95 flex items-center justify-center">
+       class="group fixed bottom-5 right-5 z-50 bg-whatsapp-500 hover:bg-whatsapp-600 text-navy-950 p-4 rounded-full shadow-2xl shadow-whatsapp-500/40 transition-all duration-200 hover:scale-110 active:scale-95 flex items-center justify-center">
+        <span class="hidden sm:block absolute right-full mr-3 px-3 py-1.5 rounded-xl glass-panel text-xs font-semibold text-linen whitespace-nowrap opacity-0 translate-x-2 pointer-events-none group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200">
+            Recepção 24h no WhatsApp
+        </span>
         <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
             <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
         </svg>
@@ -552,7 +651,7 @@
         Mensagem copiada para a área de transferência!
     </div>
 
-    <!-- Interactive Logic for Booking Simulator -->
+    <!-- Interactive Logic for Booking Simulator & Animations -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             // Set current year in footer
@@ -560,13 +659,17 @@
 
             const suiteSelect = document.getElementById('suiteType');
             const checkinInput = document.getElementById('checkinDate');
+            const nightsSelect = document.getElementById('nightsCount');
             const guestsSelect = document.getElementById('guestsCount');
             const messagePreview = document.getElementById('messagePreview');
             const whatsappBtn = document.getElementById('dynamicWhatsappBtn');
             const copyBtn = document.getElementById('copyMsgBtn');
+            const copyAddressBtn = document.getElementById('copyAddressBtn');
             const toast = document.getElementById('toast');
 
             const PHONE_NUMBER = '5562996856067';
+            const HOTEL_ADDRESS = "GO-070, Esquina com Rua C, Quadra 01, Lote 01, Itaberaí – GO";
+            let toastTimer = null;
 
             // Set default date to today in YYYY-MM-DD format
             const today = new Date();
@@ -584,46 +687,77 @@
                 return `${parts[2]}/${parts[1]}/${parts[0]}`;
             }
 
-            function updateBookingSimulator() {
+            function buildBookingMessage() {
                 const suite = suiteSelect.value;
                 const formattedDate = formatBrazilianDate(checkinInput.value);
+                const nights = nightsSelect.value;
                 const guests = guestsSelect.value;
+                return `Olá! Gostaria de consultar disponibilidade e valores de diária no Cássio's Hotel Itaberaí:\n• Acomodação: ${suite}\n• Check-in: ${formattedDate}\n• Estadia: ${nights}\n• Hóspedes: ${guests}`;
+            }
 
-                const rawMessage = `Olá! Gostaria de consultar disponibilidade e valores de diária no Cássio's Hotel Itaberaí:\n• Acomodação: ${suite}\n• Check-in: ${formattedDate}\n• Hóspedes: ${guests}`;
-
-                // Update visual preview
+            function updateBookingSimulator() {
+                const rawMessage = buildBookingMessage();
                 messagePreview.textContent = `"${rawMessage.replace(/\n/g, ' ')}"`;
+                whatsappBtn.href = `https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(rawMessage)}`;
+            }
 
-                // Update WhatsApp URL
-                const encodedMessage = encodeURIComponent(rawMessage);
-                whatsappBtn.href = `https://wa.me/${PHONE_NUMBER}?text=${encodedMessage}`;
+            function showToast(message) {
+                toast.textContent = message;
+                toast.classList.remove('opacity-0');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => toast.classList.add('opacity-0'), 2500);
+            }
+
+            async function copyToClipboard(text, successMessage) {
+                try {
+                    if (navigator.clipboard && window.isSecureContext) {
+                        await navigator.clipboard.writeText(text);
+                    } else {
+                        const tempTextArea = document.createElement('textarea');
+                        tempTextArea.value = text;
+                        tempTextArea.setAttribute('readonly', '');
+                        tempTextArea.style.position = 'fixed';
+                        tempTextArea.style.opacity = '0';
+                        document.body.appendChild(tempTextArea);
+                        tempTextArea.select();
+                        document.execCommand('copy');
+                        document.body.removeChild(tempTextArea);
+                    }
+                    showToast(successMessage);
+                } catch (err) {
+                    console.error('Erro ao copiar texto:', err);
+                }
             }
 
             // Event listeners for real-time updates
             suiteSelect.addEventListener('change', updateBookingSimulator);
             checkinInput.addEventListener('change', updateBookingSimulator);
+            nightsSelect.addEventListener('change', updateBookingSimulator);
             guestsSelect.addEventListener('change', updateBookingSimulator);
 
-            // Copy to clipboard using execCommand fallback
             copyBtn.addEventListener('click', () => {
-                const suite = suiteSelect.value;
-                const formattedDate = formatBrazilianDate(checkinInput.value);
-                const guests = guestsSelect.value;
-                const textToCopy = `Olá! Gostaria de consultar disponibilidade e valores de diária no Cássio's Hotel Itaberaí:\n• Acomodação: ${suite}\n• Check-in: ${formattedDate}\n• Hóspedes: ${guests}`;
-
-                const tempTextArea = document.createElement('textarea');
-                tempTextArea.value = textToCopy;
-                document.body.appendChild(tempTextArea);
-                tempTextArea.select();
-                try {
-                    document.execCommand('copy');
-                    toast.classList.remove('opacity-0');
-                    setTimeout(() => toast.classList.add('opacity-0'), 2500);
-                } catch (err) {
-                    console.error('Erro ao copiar texto:', err);
-                }
-                document.body.removeChild(tempTextArea);
+                copyToClipboard(buildBookingMessage(), 'Mensagem copiada para a área de transferência!');
             });
+
+            copyAddressBtn.addEventListener('click', () => {
+                copyToClipboard(HOTEL_ADDRESS, 'Endereço copiado para a área de transferência!');
+            });
+
+            // Scroll reveal animations
+            const revealEls = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries, obs) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            obs.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.12 });
+                revealEls.forEach((el) => observer.observe(el));
+            } else {
+                revealEls.forEach((el) => el.classList.add('is-visible'));
+            }
 
             // Initial run
             updateBookingSimulator();
