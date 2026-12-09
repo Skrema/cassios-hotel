@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cássio's Hotel Itaberaí | Conforto & Atendimento 24h na GO-070</title>
-    <meta name="description" content="Hospedagem confortável, tranquila e prática em Itaberaí–GO. Atendimento 24 horas, café da manhã incluso, suítes climatizadas com ar-condicionado e Wi-Fi.">
+    <meta name="description" content="Hospedagem confortável, tranquila e prática em Itaberaí–GO. Atendimento 24 horas, café da manhã incluso, suítes climatizadas com ar-condicionado e Wi-Fi na GO-070.">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#0F172A">
     <link rel="canonical" href="https://skrema.github.io/cassios-hotel/">
@@ -15,13 +15,15 @@
     <meta property="og:locale" content="pt_BR">
     <meta property="og:site_name" content="Cássio's Hotel Itaberaí">
     <meta property="og:title" content="Cássio's Hotel Itaberaí | Conforto & Atendimento 24h na GO-070">
-    <meta property="og:description" content="Hospedagem confortável e prática em Itaberaí–GO. Recepção 24h, café da manhã colonial incluso, ar-condicionado e Wi-Fi rápido.">
+    <meta property="og:description" content="Hospedagem confortável e prática em Itaberaí–GO. Recepção 24h, café da manhã incluso, ar-condicionado e Wi-Fi.">
     <meta property="og:url" content="https://skrema.github.io/cassios-hotel/">
+    <meta property="og:image" content="https://skrema.github.io/cassios-hotel/assets/img/fachada-aerea.jpg">
 
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Cássio's Hotel Itaberaí | Conforto & Atendimento 24h na GO-070">
     <meta name="twitter:description" content="Hospedagem confortável e prática em Itaberaí–GO. Recepção 24h, café da manhã incluso, suítes climatizadas e Wi-Fi.">
+    <meta name="twitter:image" content="https://skrema.github.io/cassios-hotel/assets/img/fachada-aerea.jpg">
 
     <!-- Dados Estruturados (SEO Local - Hotel) -->
     <script type="application/ld+json">
@@ -31,6 +33,7 @@
         "name": "Cássio's Hotel Itaberaí",
         "description": "Hospedagem confortável, tranquila e prática na GO-070 em Itaberaí–GO. Atendimento 24 horas, café da manhã incluso, suítes climatizadas e Wi-Fi.",
         "url": "https://skrema.github.io/cassios-hotel/",
+        "image": "https://skrema.github.io/cassios-hotel/assets/img/fachada-aerea.jpg",
         "telephone": "+55-62-99685-6067",
         "address": {
             "@type": "PostalAddress",
@@ -55,7 +58,7 @@
             { "@type": "LocationFeatureSpecification", "name": "Café da manhã incluso", "value": true },
             { "@type": "LocationFeatureSpecification", "name": "Ar-condicionado", "value": true },
             { "@type": "LocationFeatureSpecification", "name": "Wi-Fi gratuito", "value": true },
-            { "@type": "LocationFeatureSpecification", "name": "Serviço de lavanderia", "value": true }
+            { "@type": "LocationFeatureSpecification", "name": "Serviço de lavanderia sob consulta", "value": true }
         ],
         "sameAs": [
             "https://www.instagram.com/cassioshotelitaberai/",
@@ -63,12 +66,12 @@
         ]
     }
     </script>
-    
+
     <!-- Google Fonts: Plus Jakarta Sans & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -87,24 +90,16 @@
                             700: '#334155',
                         },
                         amber: {
+                            400: '#FBBF24',
                             500: '#F59E0B',
                             600: '#D97706',
+                            700: '#B45309',
                         },
                         linen: '#F8FAFC',
                         warmgray: '#94A3B8',
                         whatsapp: {
                             500: '#22C55E',
                             600: '#16A34A',
-                        }
-                    },
-                    animation: {
-                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-                        'float': 'float 6s ease-in-out infinite',
-                    },
-                    keyframes: {
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0)' },
-                            '50%': { transform: 'translateY(-10px)' },
                         }
                     }
                 }
@@ -113,55 +108,11 @@
     </script>
 
     <style>
-        /* Glassmorphism Utilities */
-        .glass-panel {
-            background: rgba(30, 41, 59, 0.45);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(248, 250, 252, 0.1);
-            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.35);
-        }
-
-        .glass-card {
-            background: rgba(15, 23, 42, 0.55);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(248, 250, 252, 0.08);
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .glass-card:hover {
-            background: rgba(30, 41, 59, 0.7);
-            border-color: rgba(245, 158, 11, 0.4);
-            transform: translateY(-2px);
-            box-shadow: 0 12px 28px -4px rgba(0, 0, 0, 0.45);
-        }
-
-        .glass-input {
-            background: rgba(15, 23, 42, 0.7);
-            border: 1px solid rgba(248, 250, 252, 0.15);
-            color: #F8FAFC;
-            transition: border-color 0.2s ease, box-shadow 0.2s ease;
-        }
-
-        .glass-input:focus {
-            outline: none;
-            border-color: #F59E0B;
-            box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
-        }
-
-        /* Custom color-scheme for date input icon in dark mode */
-        input[type="date"]::-webkit-calendar-picker-indicator {
-            filter: invert(1);
-            cursor: pointer;
-            opacity: 0.8;
-        }
-
         /* Scroll Reveal Animations */
         .reveal {
             opacity: 0;
             transform: translateY(18px);
-            transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+            transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
         }
 
         .reveal.is-visible {
@@ -176,303 +127,735 @@
                 transition: none;
             }
         }
+
+        /* Accordion smooth transition */
+        .suite-details {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.3s ease;
+        }
+
+        .suite-details.is-open {
+            grid-template-rows: 1fr;
+        }
+
+        .suite-details-inner {
+            overflow: hidden;
+        }
+
+        /* Dark input date indicator */
+        .input-dark::-webkit-calendar-picker-indicator {
+            filter: invert(1);
+            cursor: pointer;
+            opacity: 0.85;
+        }
     </style>
 </head>
-<body class="bg-navy-900 text-linen font-sans antialiased selection:bg-amber-500 selection:text-navy-900 relative overflow-x-hidden min-h-screen">
+<body class="bg-linen text-navy-900 font-sans antialiased selection:bg-amber-500 selection:text-navy-950 overflow-x-hidden">
 
-    <!-- Ambient Background Orbs (Glassmorphism Depth) -->
-    <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-        <div class="absolute -top-24 -left-24 w-96 h-96 bg-amber-600/20 rounded-full blur-[110px] animate-pulse-slow"></div>
-        <div class="absolute top-1/3 -right-32 w-[28rem] h-[28rem] bg-blue-600/15 rounded-full blur-[120px]"></div>
-        <div class="absolute bottom-0 left-1/4 w-96 h-96 bg-amber-500/10 rounded-full blur-[130px]"></div>
-    </div>
+    <!-- 1. HEADER FIXO ENXUTO -->
+    <header class="fixed top-0 inset-x-0 z-40 bg-navy-950/95 backdrop-blur-md border-b border-amber-500/20 shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-[72px] flex items-center justify-between gap-4">
+            <!-- Logo -->
+            <a href="#inicio" class="flex items-center gap-3 group shrink-0 min-h-[44px]">
+                <div class="w-10 h-10 rounded-xl bg-navy-800 border border-amber-500/40 flex items-center justify-center shadow-sm group-hover:border-amber-400 transition-colors">
+                    <span class="font-display font-extrabold text-sm tracking-wider text-amber-400">CH</span>
+                </div>
+                <div class="leading-tight">
+                    <span class="block font-display font-bold text-base text-linen tracking-tight">Cássio's Hotel</span>
+                    <span class="block text-[11px] font-medium text-amber-400 uppercase tracking-widest">Itaberaí • GO</span>
+                </div>
+            </a>
 
-    <!-- Main Container -->
-    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8 sm:space-y-10">
+            <!-- Desktop Navigation -->
+            <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-200">
+                <a href="#comodidades" class="hover:text-amber-400 transition-colors py-2">Comodidades</a>
+                <a href="#suites" class="hover:text-amber-400 transition-colors py-2">Suítes</a>
+                <a href="#localizacao" class="hover:text-amber-400 transition-colors py-2">Localização</a>
+            </nav>
 
-        <!-- 1. HERO / LINK-IN-BIO CARD -->
-        <header class="glass-panel rounded-3xl p-6 sm:p-10 text-center relative overflow-hidden">
-            <!-- Top Subtle Accent Line -->
-            <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-amber-500 to-transparent opacity-80"></div>
-
-            <!-- Status & Rating Badges -->
-            <div class="flex flex-wrap items-center justify-center gap-2.5 mb-6">
-                <!-- 24h Live Badge -->
-                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wide uppercase bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
-                    <span class="relative flex h-2 w-2">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
-                    </span>
-                    Aberto 24 Horas
-                </span>
-
-                <!-- Google Rating Badge -->
-                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30">
-                    <svg class="w-3.5 h-3.5 text-amber-400 fill-current" viewBox="0 0 20 20">
-                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
-                    </svg>
-                    4.3 no Google (133+ avaliações)
-                </span>
-            </div>
-
-            <!-- Brand Emblem / Monogram -->
-            <div class="mx-auto w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-gradient-to-br from-navy-800 to-navy-950 border border-amber-500/40 shadow-lg flex flex-col items-center justify-center mb-5 relative group">
-                <svg class="w-8 h-8 text-amber-400 mb-0.5 transition-transform duration-300 group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01" />
-                </svg>
-                <span class="font-display font-extrabold text-xs tracking-widest text-amber-400">CH</span>
-            </div>
-
-            <!-- Brand Title & Taglines -->
-            <h1 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl tracking-tight text-linen mb-3">
-                Cássio's Hotel <span class="text-amber-400">Itaberaí</span>
-            </h1>
-            
-            <p class="text-base sm:text-lg text-linen/90 font-medium max-w-2xl mx-auto mb-2">
-                Conforto, tranquilidade e atendimento 24h em Itaberaí–GO
-            </p>
-            <p class="text-sm text-warmgray max-w-xl mx-auto mb-7">
-                Sua melhor parada na <strong class="text-linen font-medium">GO-070</strong>. Café da manhã incluso para começar bem o seu dia, seja a trabalho ou a passeio.
-            </p>
-
-            <!-- Primary Link-Tree Action Buttons -->
-            <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 max-w-xl mx-auto">
-                <!-- Primary WhatsApp CTA -->
-                <a href="https://wa.me/5562996856067?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20e%20di%C3%A1rias%20no%20C%C3%A1ssio's%20Hotel%20Itabera%C3%AD." 
-                   target="_blank" 
+            <!-- Actions: WhatsApp + Mobile Menu Toggle -->
+            <div class="flex items-center gap-2.5">
+                <a href="https://wa.me/5562996856067?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20e%20di%C3%A1rias%20no%20C%C3%A1ssio's%20Hotel%20Itabera%C3%AD."
+                   target="_blank"
                    rel="noopener noreferrer"
-                   class="flex-1 inline-flex items-center justify-center gap-2.5 bg-whatsapp-500 hover:bg-whatsapp-600 text-navy-950 font-display font-bold text-base px-6 py-4 rounded-2xl shadow-lg shadow-whatsapp-500/25 transition-all duration-200 hover:scale-[1.02] active:scale-[0.99]">
-                    <!-- WhatsApp Icon -->
-                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                   class="inline-flex items-center justify-center gap-2 bg-whatsapp-500 hover:bg-whatsapp-600 text-navy-950 font-display font-bold text-xs sm:text-sm px-4 sm:px-5 min-h-[44px] rounded-full shadow-md shadow-whatsapp-500/20 transition-all">
+                    <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
                     </svg>
-                    Reservar no WhatsApp
+                    <span>WhatsApp</span>
                 </a>
 
-                <!-- Secondary Quick Jump to Simulator -->
-                <a href="#simulador" 
-                   class="inline-flex items-center justify-center gap-2 glass-card text-linen hover:text-amber-400 font-display font-semibold text-sm sm:text-base px-5 py-4 rounded-2xl">
-                    <svg class="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                <button type="button"
+                        id="mobileMenuBtn"
+                        aria-label="Abrir menu"
+                        aria-expanded="false"
+                        aria-controls="mobileNav"
+                        class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl bg-navy-800 text-linen border border-white/10 hover:border-amber-400/50 transition-colors">
+                    <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
                     </svg>
-                    Simular Estadia
-                </a>
+                    <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
             </div>
+        </div>
 
-            <!-- Quick Link-Tree Directory Strip -->
-            <div class="mt-6 pt-6 border-t border-linen/10 grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs sm:text-sm">
-                <a href="#comodidades" class="glass-card py-2.5 px-3 rounded-xl flex items-center justify-center gap-1.5 text-warmgray hover:text-linen">
-                    <span class="text-amber-400">✦</span> Comodidades
-                </a>
-                <a href="#suites" class="glass-card py-2.5 px-3 rounded-xl flex items-center justify-center gap-1.5 text-warmgray hover:text-linen">
-                    <span class="text-amber-400">✦</span> Nossas Suítes
-                </a>
-                <a href="#localizacao" class="glass-card py-2.5 px-3 rounded-xl flex items-center justify-center gap-1.5 text-warmgray hover:text-linen">
-                    <span class="text-amber-400">✦</span> Como Chegar
-                </a>
-                <a href="tel:+5562996856067" class="glass-card py-2.5 px-3 rounded-xl flex items-center justify-center gap-1.5 text-warmgray hover:text-linen">
-                    <span class="text-amber-400">✦</span> (62) 99685-6067
-                </a>
+        <!-- Mobile Drawer Menu -->
+        <nav id="mobileNav" aria-label="Menu mobile" class="hidden md:hidden bg-navy-900 border-t border-white/10 px-4 py-3 space-y-1">
+            <a href="#comodidades" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-linen hover:bg-navy-800 hover:text-amber-400 transition-colors">Comodidades</a>
+            <a href="#suites" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-linen hover:bg-navy-800 hover:text-amber-400 transition-colors">Suítes</a>
+            <a href="#localizacao" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-linen hover:bg-navy-800 hover:text-amber-400 transition-colors">Localização</a>
+        </nav>
+    </header>
+
+    <!-- 2. HERO EM TELA CHEIA COM FOTO REAL DA FACHADA + OVERLAY AZUL-MARINHO -->
+    <section id="inicio" class="relative min-h-[82vh] sm:min-h-[640px] flex items-center pt-24 pb-28 sm:pb-36 overflow-hidden bg-navy-950">
+        <!-- Real Facade Photo Background -->
+        <img src="assets/img/fachada-aerea.jpg"
+             alt="Fachada aérea do Cássio's Hotel Itaberaí na rodovia GO-070"
+             class="absolute inset-0 w-full h-full object-cover object-center"
+             fetchpriority="high">
+        <!-- Deep Navy Overlay for High Contrast -->
+        <div class="absolute inset-0 bg-gradient-to-b from-navy-950/85 via-navy-900/75 to-navy-950/90"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-navy-950/85 via-navy-950/55 to-transparent"></div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 w-full">
+            <div class="max-w-2xl">
+                <!-- Badges: Aberto 24h & 4.3 Google (133+ avaliações) -->
+                <div class="flex flex-wrap items-center gap-2.5 mb-6">
+                    <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wide uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 backdrop-blur-sm">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+                        </span>
+                        Aberto 24 Horas
+                    </span>
+
+                    <a href="#avaliacoes"
+                       class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-400/40 hover:bg-amber-500/30 transition-colors backdrop-blur-sm">
+                        <svg class="w-3.5 h-3.5 text-amber-400 fill-current" viewBox="0 0 20 20" aria-hidden="true">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                        4.3 no Google (133+ avaliações)
+                    </a>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.35rem] leading-[1.12] tracking-tight text-white mb-4">
+                    Cássio's Hotel <span class="text-amber-400">Itaberaí</span>
+                </h1>
+
+                <p class="text-base sm:text-xl text-slate-100 font-medium leading-relaxed mb-3">
+                    Conforto, tranquilidade e recepção 24h com acesso direto pela <strong class="text-amber-400 font-semibold">GO-070</strong>.
+                </p>
+
+                <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-8 max-w-xl">
+                    Suítes climatizadas com ar-condicionado, Wi-Fi gratuito e café da manhã incluso para viajantes a trabalho, famílias e equipes em Itaberaí–GO.
+                </p>
+
+                <!-- Primary Hero CTAs -->
+                <div id="heroWhatsappWrap" class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 max-w-lg">
+                    <a href="https://wa.me/5562996856067?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20disponibilidade%20e%20di%C3%A1rias%20no%20C%C3%A1ssio's%20Hotel%20Itabera%C3%AD."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="flex-1 inline-flex items-center justify-center gap-2.5 bg-whatsapp-500 hover:bg-whatsapp-600 text-navy-950 font-display font-extrabold text-base px-6 min-h-[54px] rounded-xl shadow-xl shadow-whatsapp-500/25 transition-all hover:scale-[1.02] active:scale-[0.99]">
+                        <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+                        </svg>
+                        Reservar no WhatsApp
+                    </a>
+
+                    <a href="#simulador"
+                       class="inline-flex items-center justify-center gap-2 bg-navy-900/80 hover:bg-navy-800 text-white border border-amber-400/50 font-display font-bold text-base px-6 min-h-[54px] rounded-xl backdrop-blur-sm transition-all">
+                        <svg class="w-5 h-5 text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                        Simular Estadia
+                    </a>
+                </div>
             </div>
-        </header>
+        </div>
+    </section>
 
-        <!-- 2. COMODIDADES E SERVIÇOS -->
-        <section id="comodidades" class="space-y-4 reveal">
-            <div class="flex flex-col sm:flex-row sm:items-end justify-between px-1">
+    <!-- 3. BARRA COMPACTA DE RESERVA LOGO ABAIXO DO HERO -->
+    <section aria-label="Consulta rápida de reserva" class="relative z-20 -mt-14 sm:-mt-16 px-4 sm:px-6">
+        <div class="max-w-5xl mx-auto bg-white rounded-2xl shadow-2xl border border-slate-200 p-4 sm:p-6">
+            <form id="quickBarForm" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5 items-end">
                 <div>
-                    <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Estrutura & Conforto</span>
-                    <h2 class="font-display font-bold text-2xl sm:text-3xl text-linen mt-0.5">Tudo para o seu descanso</h2>
+                    <label for="quickSuite" class="block text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-1.5">Suíte</label>
+                    <select id="quickSuite" class="w-full min-h-[46px] rounded-lg border border-slate-300 bg-slate-50 px-3.5 text-sm font-medium text-navy-900 focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20">
+                        <option value="Suíte Individual">Suíte Individual</option>
+                        <option value="Suíte Dupla (Casal)" selected>Suíte Dupla (Casal)</option>
+                        <option value="Suíte Dupla (Solteiro/Twin)">Suíte Dupla (Twin)</option>
+                        <option value="Suíte Familiar">Suíte Familiar</option>
+                    </select>
                 </div>
-                <p class="text-xs sm:text-sm text-warmgray mt-1 sm:mt-0">Praticidade pensada para viajantes e empresas</p>
+
+                <div>
+                    <label for="quickCheckin" class="block text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-1.5">Check-in</label>
+                    <input type="date" id="quickCheckin" class="w-full min-h-[46px] rounded-lg border border-slate-300 bg-slate-50 px-3.5 text-sm font-medium text-navy-900 focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20">
+                </div>
+
+                <div>
+                    <label for="quickNights" class="block text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-1.5">Diárias</label>
+                    <select id="quickNights" class="w-full min-h-[46px] rounded-lg border border-slate-300 bg-slate-50 px-3.5 text-sm font-medium text-navy-900 focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20">
+                        <option value="1 diária" selected>1 Diária</option>
+                        <option value="2 diárias">2 Diárias</option>
+                        <option value="3 diárias">3 Diárias</option>
+                        <option value="4 ou mais diárias">4+ Diárias</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="quickGuests" class="block text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-1.5">Hóspedes</label>
+                    <select id="quickGuests" class="w-full min-h-[46px] rounded-lg border border-slate-300 bg-slate-50 px-3.5 text-sm font-medium text-navy-900 focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20">
+                        <option value="1 adulto">1 Hóspede</option>
+                        <option value="2 adultos" selected>2 Hóspedes</option>
+                        <option value="3 hóspedes">3 Hóspedes</option>
+                        <option value="4 ou mais hóspedes">4+ Hóspedes</option>
+                    </select>
+                </div>
+
+                <div class="sm:col-span-2 lg:col-span-1">
+                    <a id="quickWhatsappBtn"
+                       href="https://wa.me/5562996856067"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="w-full min-h-[46px] inline-flex items-center justify-center gap-2 bg-navy-900 hover:bg-navy-800 text-amber-400 font-display font-bold text-sm px-5 rounded-lg shadow-md transition-colors">
+                        Consultar Agora
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </form>
+            <div class="mt-3 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+                <span>Café da manhã incluso • Recepção 24h sem taxa de reserva</span>
+                <a href="#simulador" class="font-semibold text-amber-700 hover:text-amber-600 underline underline-offset-2">
+                    Abrir simulador completo ↓
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SEÇÃO CLARA: SUÍTES COM FOTO REAL, CHIP DE CAPACIDADE, "VER DETALHES" EXPANSÍVEL E CTAS -->
+    <section id="suites" class="py-16 sm:py-20 bg-linen reveal">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Acomodações</span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-navy-900 mt-1">Escolha sua Suíte</h2>
+                    <p class="text-sm sm:text-base text-slate-600 mt-2 max-w-2xl">
+                        Todas as categorias contam com ar-condicionado, Wi-Fi gratuito, café da manhã incluso e atendimento 24 horas.
+                    </p>
+                </div>
+                <a href="#simulador" class="inline-flex items-center gap-2 text-sm font-bold text-navy-900 bg-white border border-slate-300 hover:border-amber-500 px-4 min-h-[44px] rounded-full shadow-sm transition-colors self-start md:self-auto">
+                    Simular estadia personalizada
+                    <span aria-hidden="true">→</span>
+                </a>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                <!-- Card 1: Recepção 24h -->
-                <div class="glass-card rounded-2xl p-5 flex items-start gap-4">
-                    <div class="p-3 rounded-xl bg-amber-500/15 text-amber-400 border border-amber-500/20 shrink-0">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                        </svg>
-                    </div>
-                    <div>
-                        <h3 class="font-display font-bold text-base text-linen">Recepção 24 Horas</h3>
-                        <p class="text-sm text-warmgray mt-1 leading-relaxed">Check-in e check-out flexíveis a qualquer hora do dia ou da madrugada, sem pressa.</p>
-                    </div>
-                </div>
-
-                <!-- Card 2: Café da Manhã Incluso -->
-                <div class="glass-card rounded-2xl p-5 flex items-start gap-4">
-                    <div class="p-3 rounded-xl bg-amber-500/15 text-amber-400 border border-amber-500/20 shrink-0">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8zm4-7v3m4-3v3m4-3v3" />
-                        </svg>
-                    </div>
-                    <div>
-                        <h3 class="font-display font-bold text-base text-linen">Café da Manhã Incluso</h3>
-                        <p class="text-sm text-warmgray mt-1 leading-relaxed">Estilo colonial e regional fresquinho já incluso na diária para começar bem o seu dia.</p>
-                    </div>
-                </div>
-
-                <!-- Card 3: Suítes Climatizadas & Wi-Fi -->
-                <div class="glass-card rounded-2xl p-5 flex items-start gap-4">
-                    <div class="p-3 rounded-xl bg-amber-500/15 text-amber-400 border border-amber-500/20 shrink-0">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0" />
-                        </svg>
-                    </div>
-                    <div>
-                        <h3 class="font-display font-bold text-base text-linen">Climatização & Wi-Fi</h3>
-                        <p class="text-sm text-warmgray mt-1 leading-relaxed">Suítes equipadas com ar-condicionado silencioso e Wi-Fi rápido para trabalho ou lazer.</p>
-                    </div>
-                </div>
-
-                <!-- Card 4: Acesso Direto GO-070 -->
-                <div class="glass-card rounded-2xl p-5 flex items-start gap-4">
-                    <div class="p-3 rounded-xl bg-amber-500/15 text-amber-400 border border-amber-500/20 shrink-0">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
-                        </svg>
-                    </div>
-                    <div>
-                        <h3 class="font-display font-bold text-base text-linen">Acesso Direto na GO-070</h3>
-                        <p class="text-sm text-warmgray mt-1 leading-relaxed">Localização estratégica na rodovia em Itaberaí, facilitando sua entrada e saída da cidade.</p>
-                    </div>
-                </div>
-
-                <!-- Card 5: Serviço de Lavanderia -->
-                <div class="glass-card rounded-2xl p-5 flex items-start gap-4 sm:col-span-2 lg:col-span-2">
-                    <div class="p-3 rounded-xl bg-amber-500/15 text-amber-400 border border-amber-500/20 shrink-0">
-                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-                        </svg>
-                    </div>
-                    <div>
-                        <div class="flex flex-wrap items-center gap-2">
-                            <h3 class="font-display font-bold text-base text-linen">Serviço de Lavanderia</h3>
-                            <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-linen/10 text-warmgray">Opcional / Sob consulta</span>
-                        </div>
-                        <p class="text-sm text-warmgray mt-1 leading-relaxed">Ideal para representantes comerciais, técnicos e estadias prolongadas que precisam de roupas limpas durante a viagem.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. CATEGORIAS DE SUÍTES -->
-        <section id="suites" class="space-y-4 reveal">
-            <div class="px-1">
-                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Acomodações</span>
-                <h2 class="font-display font-bold text-2xl sm:text-3xl text-linen mt-0.5">Escolha sua Suíte</h2>
-                <p class="text-sm text-warmgray mt-1">Todas as categorias incluem café da manhã, ar-condicionado, Wi-Fi gratuito e atendimento 24h.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                <!-- Suíte Individual -->
-                <article class="glass-panel rounded-2xl p-6 flex flex-col justify-between border border-linen/10 hover:border-amber-500/40 transition-all">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-300">Corporativo & Trânsito</span>
-                            <svg class="w-6 h-6 text-amber-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+                <!-- Card 1: Suíte Individual -->
+                <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col">
+                    <div class="relative h-60 overflow-hidden bg-slate-100">
+                        <img src="assets/img/suite-1.jpg"
+                             alt="Foto real da Suíte Individual do Cássio's Hotel Itaberaí"
+                             class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105"
+                             loading="lazy">
+                        <span class="absolute bottom-3 left-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-navy-950/90 text-white backdrop-blur-sm">
+                            <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                             </svg>
-                        </div>
-                        <h3 class="font-display font-bold text-xl text-linen mb-2">Suíte Individual</h3>
-                        <p class="text-sm text-warmgray mb-4 leading-relaxed">
-                            Perfeita para viajantes a trabalho, motoristas e representantes comerciais que buscam privacidade e sono tranquilo.
-                        </p>
-                        <ul class="space-y-2 text-xs text-linen/85 mb-6">
-                            <li class="flex items-center gap-2"><span class="text-amber-400">✓</span> 1 Hóspede • Ambiente silencioso</li>
-                            <li class="flex items-center gap-2"><span class="text-amber-400">✓</span> Ar-condicionado & Wi-Fi rápido</li>
-                            <li class="flex items-center gap-2"><span class="text-amber-400">✓</span> Café da manhã colonial incluso</li>
-                        </ul>
+                            1 Hóspede
+                        </span>
                     </div>
-                    <a href="https://wa.me/5562996856067?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20a%20tarifa%20da%20*Su%C3%ADte%20Individual*%20no%20C%C3%A1ssio's%20Hotel%20Itabera%C3%AD."
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="w-full py-3 px-4 rounded-xl bg-whatsapp-500/15 hover:bg-whatsapp-500 text-whatsapp-500 hover:text-navy-950 border border-whatsapp-500/40 font-display font-bold text-sm text-center transition-all flex items-center justify-center gap-2">
-                        Consultar Suíte Individual
-                        <span aria-hidden="true">→</span>
-                    </a>
+
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Corporativo &amp; Trânsito</span>
+                            <h3 class="font-display font-extrabold text-xl text-navy-900 mt-1 mb-2">Suíte Individual</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Ideal para viajantes a trabalho, motoristas e representantes comerciais que buscam privacidade e descanso tranquilo.
+                            </p>
+
+                            <ul class="space-y-1.5 text-xs text-slate-700 mb-4">
+                                <li class="flex items-center gap-2"><span class="text-amber-600 font-bold">✓</span> Ar-condicionado e Wi-Fi gratuito</li>
+                                <li class="flex items-center gap-2"><span class="text-amber-600 font-bold">✓</span> Café da manhã incluso</li>
+                                <li class="flex items-center gap-2"><span class="text-amber-600 font-bold">✓</span> Banheiro privativo e TV</li>
+                            </ul>
+
+                            <!-- Expandable Details Button -->
+                            <button type="button"
+                                    class="toggle-details-btn w-full flex items-center justify-between px-3.5 min-h-[44px] rounded-xl bg-slate-100 hover:bg-slate-200/80 text-xs font-bold text-navy-900 transition-colors mb-4"
+                                    aria-expanded="false">
+                                <span>Ver detalhes da suíte</span>
+                                <svg class="w-4 h-4 transition-transform duration-200 chevron-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </button>
+
+                            <div class="suite-details">
+                                <div class="suite-details-inner">
+                                    <div class="p-3.5 mb-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 space-y-2">
+                                        <p><strong>Equipamentos:</strong> Cama de solteiro ou casal para uso individual, ar-condicionado, TV, frigobar e banheiro privativo.</p>
+                                        <p><strong>Incluso na diária:</strong> Café da manhã servido no hotel e recepção 24h na GO-070.</p>
+                                        <p><strong>Opcional:</strong> Serviço de lavanderia sob consulta.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="space-y-2.5 pt-2 border-t border-slate-100">
+                            <button type="button"
+                                    data-select-suite="Suíte Individual"
+                                    class="consult-availability-btn w-full min-h-[46px] px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-display font-bold text-sm transition-colors">
+                                Consultar disponibilidade
+                            </button>
+                            <a href="https://wa.me/5562996856067?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20a%20tarifa%20da%20*Su%C3%ADte%20Individual*%20no%20C%C3%A1ssio's%20Hotel%20Itabera%C3%AD."
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="w-full min-h-[46px] px-4 rounded-xl bg-whatsapp-500/15 hover:bg-whatsapp-500 text-emerald-800 hover:text-navy-950 border border-whatsapp-500/40 font-display font-bold text-sm transition-all flex items-center justify-center gap-2">
+                                Reservar Suíte Individual no WhatsApp
+                            </a>
+                        </div>
+                    </div>
                 </article>
 
-                <!-- Suíte Dupla -->
-                <article class="glass-panel rounded-2xl p-6 flex flex-col justify-between border border-amber-500/35 relative shadow-amber-500/5">
-                    <div class="absolute -top-3 right-5 bg-amber-500 text-navy-950 text-[11px] font-display font-extrabold uppercase tracking-wider px-3 py-0.5 rounded-full shadow">
+                <!-- Card 2: Suíte Dupla (MAIS PROCURADA) -->
+                <article class="bg-white rounded-2xl border-2 border-amber-500 shadow-lg hover:shadow-2xl transition-all duration-300 overflow-visible flex flex-col relative">
+                    <div class="absolute -top-3.5 right-5 z-10 bg-amber-500 text-navy-950 text-[11px] font-display font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full shadow-md">
                         Mais Procurada
                     </div>
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-300">Casal ou Twin</span>
-                            <svg class="w-6 h-6 text-amber-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+
+                    <div class="relative h-60 overflow-hidden rounded-t-[14px] bg-slate-100">
+                        <img src="assets/img/suite-1.jpg"
+                             alt="Foto real da Suíte Dupla do Cássio's Hotel Itaberaí"
+                             class="w-full h-full object-cover object-left-bottom transition-transform duration-500 hover:scale-105"
+                             loading="lazy">
+                        <span class="absolute bottom-3 left-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-navy-950/90 text-white backdrop-blur-sm">
+                            <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
                             </svg>
-                        </div>
-                        <h3 class="font-display font-bold text-xl text-linen mb-2">Suíte Dupla</h3>
-                        <p class="text-sm text-warmgray mb-4 leading-relaxed">
-                            Conforto amplo para casais em viagem pela GO-070 ou colegas de equipe corporativa (opção casal ou camas separadas).
-                        </p>
-                        <ul class="space-y-2 text-xs text-linen/85 mb-6">
-                            <li class="flex items-center gap-2"><span class="text-amber-400">✓</span> Até 2 Hóspedes • Casal ou Solteiro</li>
-                            <li class="flex items-center gap-2"><span class="text-amber-400">✓</span> Ar-condicionado & Wi-Fi rápido</li>
-                            <li class="flex items-center gap-2"><span class="text-amber-400">✓</span> Café da manhã colonial incluso</li>
-                        </ul>
+                            Até 2 Hóspedes
+                        </span>
                     </div>
-                    <a href="https://wa.me/5562996856067?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20a%20tarifa%20da%20*Su%C3%ADte%20Dupla*%20no%20C%C3%A1ssio's%20Hotel%20Itabera%C3%AD."
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="w-full py-3 px-4 rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-navy-950 font-display font-bold text-sm text-center shadow-md shadow-whatsapp-500/20 transition-all flex items-center justify-center gap-2">
-                        Consultar Suíte Dupla
-                        <span aria-hidden="true">→</span>
-                    </a>
+
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Casal ou Twin</span>
+                            <h3 class="font-display font-extrabold text-xl text-navy-900 mt-1 mb-2">Suíte Dupla</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Conforto prático para casais em viagem pela GO-070 ou colegas de equipe corporativa (opção casal ou camas separadas).
+                            </p>
+
+                            <ul class="space-y-1.5 text-xs text-slate-700 mb-4">
+                                <li class="flex items-center gap-2"><span class="text-amber-600 font-bold">✓</span> Opção Casal ou 2 camas de solteiro</li>
+                                <li class="flex items-center gap-2"><span class="text-amber-600 font-bold">✓</span> Ar-condicionado e Wi-Fi gratuito</li>
+                                <li class="flex items-center gap-2"><span class="text-amber-600 font-bold">✓</span> Café da manhã incluso</li>
+                            </ul>
+
+                            <!-- Expandable Details Button -->
+                            <button type="button"
+                                    class="toggle-details-btn w-full flex items-center justify-between px-3.5 min-h-[44px] rounded-xl bg-amber-50 hover:bg-amber-100/80 text-xs font-bold text-navy-900 border border-amber-200 transition-colors mb-4"
+                                    aria-expanded="false">
+                                <span>Ver detalhes da suíte</span>
+                                <svg class="w-4 h-4 transition-transform duration-200 chevron-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </button>
+
+                            <div class="suite-details">
+                                <div class="suite-details-inner">
+                                    <div class="p-3.5 mb-4 rounded-xl bg-amber-50/60 border border-amber-200 text-xs text-slate-700 space-y-2">
+                                        <p><strong>Configuração:</strong> Cama de casal ou duas camas de solteiro (informar preferência ao consultar), ar-condicionado, TV, frigobar e banheiro privativo.</p>
+                                        <p><strong>Incluso na diária:</strong> Café da manhã servido no hotel e atendimento 24h.</p>
+                                        <p><strong>Opcional:</strong> Serviço de lavanderia sob consulta.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="space-y-2.5 pt-2 border-t border-slate-100">
+                            <button type="button"
+                                    data-select-suite="Suíte Dupla (Casal)"
+                                    class="consult-availability-btn w-full min-h-[46px] px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-amber-400 font-display font-bold text-sm transition-colors">
+                                Consultar disponibilidade
+                            </button>
+                            <a href="https://wa.me/5562996856067?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20a%20tarifa%20da%20*Su%C3%ADte%20Dupla*%20no%20C%C3%A1ssio's%20Hotel%20Itabera%C3%AD."
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="w-full min-h-[46px] px-4 rounded-xl bg-whatsapp-500 hover:bg-whatsapp-600 text-navy-950 font-display font-extrabold text-sm shadow-md shadow-whatsapp-500/20 transition-all flex items-center justify-center gap-2">
+                                Reservar Suíte Dupla no WhatsApp
+                            </a>
+                        </div>
+                    </div>
                 </article>
 
-                <!-- Suíte Familiar -->
-                <article class="glass-panel rounded-2xl p-6 flex flex-col justify-between border border-linen/10 hover:border-amber-500/40 transition-all">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-300">Grupos & Famílias</span>
-                            <svg class="w-6 h-6 text-amber-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <!-- Card 3: Suíte Familiar -->
+                <article class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col">
+                    <div class="relative h-60 overflow-hidden bg-slate-100">
+                        <img src="assets/img/suite-2.jpg"
+                             alt="Foto real da Suíte Familiar do Cássio's Hotel Itaberaí"
+                             class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105"
+                             loading="lazy">
+                        <span class="absolute bottom-3 left-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-navy-950/90 text-white backdrop-blur-sm">
+                            <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
                             </svg>
-                        </div>
-                        <h3 class="font-display font-bold text-xl text-linen mb-2">Suíte Familiar</h3>
-                        <p class="text-sm text-warmgray mb-4 leading-relaxed">
-                            Espaço acolhedor para famílias em férias, eventos locais ou pequenas equipes buscando economia e praticidade.
-                        </p>
-                        <ul class="space-y-2 text-xs text-linen/85 mb-6">
-                            <li class="flex items-center gap-2"><span class="text-amber-400">✓</span> 3 ou mais Hóspedes • Espaço amplo</li>
-                            <li class="flex items-center gap-2"><span class="text-amber-400">✓</span> Ar-condicionado & Wi-Fi rápido</li>
-                            <li class="flex items-center gap-2"><span class="text-amber-400">✓</span> Café da manhã colonial incluso</li>
-                        </ul>
+                            3+ Hóspedes
+                        </span>
                     </div>
-                    <a href="https://wa.me/5562996856067?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20a%20tarifa%20da%20*Su%C3%ADte%20Familiar*%20no%20C%C3%A1ssio's%20Hotel%20Itabera%C3%AD."
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="w-full py-3 px-4 rounded-xl bg-whatsapp-500/15 hover:bg-whatsapp-500 text-whatsapp-500 hover:text-navy-950 border border-whatsapp-500/40 font-display font-bold text-sm text-center transition-all flex items-center justify-center gap-2">
-                        Consultar Suíte Familiar
-                        <span aria-hidden="true">→</span>
-                    </a>
+
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Famílias &amp; Equipes</span>
+                            <h3 class="font-display font-extrabold text-xl text-navy-900 mt-1 mb-2">Suíte Familiar</h3>
+                            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Acomodação ampla para famílias em viagem ou equipes de trabalho que precisam de mais camas no mesmo ambiente.
+                            </p>
+
+                            <ul class="space-y-1.5 text-xs text-slate-700 mb-4">
+                                <li class="flex items-center gap-2"><span class="text-amber-600 font-bold">✓</span> Múltiplas camas • Espaço amplo</li>
+                                <li class="flex items-center gap-2"><span class="text-amber-600 font-bold">✓</span> Ar-condicionado e Wi-Fi gratuito</li>
+                                <li class="flex items-center gap-2"><span class="text-amber-600 font-bold">✓</span> Café da manhã incluso</li>
+                            </ul>
+
+                            <!-- Expandable Details Button -->
+                            <button type="button"
+                                    class="toggle-details-btn w-full flex items-center justify-between px-3.5 min-h-[44px] rounded-xl bg-slate-100 hover:bg-slate-200/80 text-xs font-bold text-navy-900 transition-colors mb-4"
+                                    aria-expanded="false">
+                                <span>Ver detalhes da suíte</span>
+                                <svg class="w-4 h-4 transition-transform duration-200 chevron-icon" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </button>
+
+                            <div class="suite-details">
+                                <div class="suite-details-inner">
+                                    <div class="p-3.5 mb-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700 space-y-2">
+                                        <p><strong>Equipamentos:</strong> Múltiplas camas de solteiro, ar-condicionado, TV e banheiro privativo.</p>
+                                        <p><strong>Incluso na diária:</strong> Café da manhã para os hóspedes e recepção 24h.</p>
+                                        <p><strong>Opcional:</strong> Serviço de lavanderia sob consulta para estadias prolongadas.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="space-y-2.5 pt-2 border-t border-slate-100">
+                            <button type="button"
+                                    data-select-suite="Suíte Familiar"
+                                    class="consult-availability-btn w-full min-h-[46px] px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-display font-bold text-sm transition-colors">
+                                Consultar disponibilidade
+                            </button>
+                            <a href="https://wa.me/5562996856067?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20a%20tarifa%20da%20*Su%C3%ADte%20Familiar*%20no%20C%C3%A1ssio's%20Hotel%20Itabera%C3%AD."
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="w-full min-h-[46px] px-4 rounded-xl bg-whatsapp-500/15 hover:bg-whatsapp-500 text-emerald-800 hover:text-navy-950 border border-whatsapp-500/40 font-display font-bold text-sm transition-all flex items-center justify-center gap-2">
+                                Reservar Suíte Familiar no WhatsApp
+                            </a>
+                        </div>
+                    </div>
                 </article>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- 4. SIMULADOR RÁPIDO DE RESERVA / MENSAGEM AUTOMÁTICA WHATSAPP -->
-        <section id="simulador" class="glass-panel rounded-3xl p-6 sm:p-8 border border-amber-500/25 relative overflow-hidden reveal">
-            <div class="max-w-3xl mx-auto">
-                <div class="text-center mb-6">
+    <!-- 5. SEÇÃO MARINHO + DOURADO: COMODIDADES REAIS COM FOTO PEQUENA POR ITEM -->
+    <section id="comodidades" class="py-16 sm:py-20 bg-navy-900 text-linen reveal">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Estrutura &amp; Serviços Reais</span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-1">Tudo para o seu descanso</h2>
+                </div>
+                <p class="text-sm text-slate-300 max-w-md">
+                    Praticidade real para quem passa por Itaberaí a trabalho ou em família, sem surpresas.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Item 1: Recepção 24h -->
+                <div class="bg-navy-800/80 border border-navy-700 hover:border-amber-500/50 rounded-2xl p-4 flex items-center gap-4 transition-all">
+                    <img src="assets/img/recepcao.jpg"
+                         alt="Recepção 24 horas do Cássio's Hotel Itaberaí"
+                         class="w-20 h-20 sm:w-24 sm:h-24 rounded-xl object-cover shrink-0 border border-white/10"
+                         loading="lazy">
+                    <div>
+                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-amber-400">Sempre aberto</span>
+                        <h3 class="font-display font-bold text-base text-white mt-0.5">Recepção 24 Horas</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">Atendimento presencial a qualquer hora do dia ou da madrugada.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2: Café da Manhã Incluso -->
+                <div class="bg-navy-800/80 border border-navy-700 hover:border-amber-500/50 rounded-2xl p-4 flex items-center gap-4 transition-all">
+                    <img src="assets/img/cafe-copa.jpg"
+                         alt="Café da manhã incluso no Cássio's Hotel Itaberaí"
+                         class="w-20 h-20 sm:w-24 sm:h-24 rounded-xl object-cover shrink-0 border border-white/10"
+                         loading="lazy">
+                    <div>
+                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-amber-400">Incluso na diária</span>
+                        <h3 class="font-display font-bold text-base text-white mt-0.5">Café da Manhã Incluso</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">Café fresquinho servido diariamente para começar bem a viagem.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3: Ar-Condicionado & Wi-Fi -->
+                <div class="bg-navy-800/80 border border-navy-700 hover:border-amber-500/50 rounded-2xl p-4 flex items-center gap-4 transition-all">
+                    <img src="assets/img/suite-1.jpg"
+                         alt="Suíte com ar-condicionado e Wi-Fi no Cássio's Hotel"
+                         class="w-20 h-20 sm:w-24 sm:h-24 rounded-xl object-cover shrink-0 border border-white/10"
+                         loading="lazy">
+                    <div>
+                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-amber-400">Conforto</span>
+                        <h3 class="font-display font-bold text-base text-white mt-0.5">Ar-Condicionado &amp; Wi-Fi</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">Suítes climatizadas e Wi-Fi gratuito em todo o hotel.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4: Acesso GO-070 -->
+                <div class="bg-navy-800/80 border border-navy-700 hover:border-amber-500/50 rounded-2xl p-4 flex items-center gap-4 transition-all">
+                    <img src="assets/img/fachada-frontal.jpg"
+                         alt="Acesso direto pela rodovia GO-070 em Itaberaí"
+                         class="w-20 h-20 sm:w-24 sm:h-24 rounded-xl object-cover shrink-0 border border-white/10"
+                         loading="lazy">
+                    <div>
+                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-amber-400">Localização</span>
+                        <h3 class="font-display font-bold text-base text-white mt-0.5">Acesso Direto GO-070</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">Entrada prática às margens da rodovia, facilitando chegadas e saídas.</p>
+                    </div>
+                </div>
+
+                <!-- Item 5: Lavanderia sob consulta -->
+                <div class="bg-navy-800/80 border border-navy-700 hover:border-amber-500/50 rounded-2xl p-4 flex items-center gap-4 md:col-span-2 lg:col-span-2 transition-all">
+                    <img src="assets/img/suite-2.jpg"
+                         alt="Roupas de cama e serviço de lavanderia sob consulta"
+                         class="w-20 h-20 sm:w-24 sm:h-24 rounded-xl object-cover shrink-0 border border-white/10"
+                         loading="lazy">
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Serviço Opcional</span>
+                            <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-white/10 text-slate-200">Sob consulta</span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-white mt-0.5">Serviço de Lavanderia</h3>
+                        <p class="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">Disponível sob consulta na recepção para representantes comerciais, técnicos e estadias prolongadas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SEÇÃO CLARA: GALERIA DE FOTOS REAIS COM "AMPLIAR FOTO / MOSTRAR MAIS FOTOS" -->
+    <section id="galeria" class="py-16 sm:py-20 bg-linen reveal">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Fotos Reais</span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-navy-900 mt-1">Conheça Nossos Espaços</h2>
+                    <p class="text-sm sm:text-base text-slate-600 mt-2">
+                        Registros reais da nossa fachada, recepção, café da manhã e suítes em Itaberaí–GO.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Initial 4 Real Photos -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <figure class="group relative rounded-2xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md">
+                    <img src="assets/img/fachada-frontal.jpg"
+                         alt="Fachada frontal do Cássio's Hotel Itaberaí"
+                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                         loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                    <figcaption class="absolute bottom-3 left-3.5 right-14 text-white font-display font-bold text-sm">Fachada Frontal</figcaption>
+                    <button type="button"
+                            data-lightbox-src="assets/img/fachada-frontal.jpg"
+                            data-lightbox-caption="Fachada frontal do Cássio's Hotel na GO-070"
+                            aria-label="Ampliar foto: Fachada Frontal"
+                            class="lightbox-trigger absolute bottom-3 right-3 px-3 min-h-[36px] rounded-full bg-white/95 hover:bg-amber-400 text-navy-950 text-xs font-bold shadow-md transition-colors">
+                        Ampliar foto
+                    </button>
+                </figure>
+
+                <figure class="group relative rounded-2xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md">
+                    <img src="assets/img/recepcao.jpg"
+                         alt="Recepção e hall de entrada 24 horas"
+                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                         loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                    <figcaption class="absolute bottom-3 left-3.5 right-14 text-white font-display font-bold text-sm">Recepção 24h</figcaption>
+                    <button type="button"
+                            data-lightbox-src="assets/img/recepcao.jpg"
+                            data-lightbox-caption="Recepção e área de estar com atendimento 24 horas"
+                            aria-label="Ampliar foto: Recepção 24h"
+                            class="lightbox-trigger absolute bottom-3 right-3 px-3 min-h-[36px] rounded-full bg-white/95 hover:bg-amber-400 text-navy-950 text-xs font-bold shadow-md transition-colors">
+                        Ampliar foto
+                    </button>
+                </figure>
+
+                <figure class="group relative rounded-2xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md">
+                    <img src="assets/img/cafe-copa.jpg"
+                         alt="Balcão de café da manhã incluso"
+                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                         loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                    <figcaption class="absolute bottom-3 left-3.5 right-14 text-white font-display font-bold text-sm">Café da Manhã</figcaption>
+                    <button type="button"
+                            data-lightbox-src="assets/img/cafe-copa.jpg"
+                            data-lightbox-caption="Área do café da manhã incluso na diária"
+                            aria-label="Ampliar foto: Café da Manhã"
+                            class="lightbox-trigger absolute bottom-3 right-3 px-3 min-h-[36px] rounded-full bg-white/95 hover:bg-amber-400 text-navy-950 text-xs font-bold shadow-md transition-colors">
+                        Ampliar foto
+                    </button>
+                </figure>
+
+                <figure class="group relative rounded-2xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md">
+                    <img src="assets/img/suite-1.jpg"
+                         alt="Suíte climatizada com cama e TV"
+                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                         loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                    <figcaption class="absolute bottom-3 left-3.5 right-14 text-white font-display font-bold text-sm">Suíte Climatizada</figcaption>
+                    <button type="button"
+                            data-lightbox-src="assets/img/suite-1.jpg"
+                            data-lightbox-caption="Suíte com ar-condicionado, TV, frigobar e Wi-Fi"
+                            aria-label="Ampliar foto: Suíte Climatizada"
+                            class="lightbox-trigger absolute bottom-3 right-3 px-3 min-h-[36px] rounded-full bg-white/95 hover:bg-amber-400 text-navy-950 text-xs font-bold shadow-md transition-colors">
+                        Ampliar foto
+                    </button>
+                </figure>
+            </div>
+
+            <!-- Extra Real Photos (Hidden until "Mostrar mais fotos" is clicked) -->
+            <div id="morePhotosGrid" class="hidden grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-5">
+                <figure class="group relative rounded-2xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md">
+                    <img src="assets/img/fachada-aerea.jpg"
+                         alt="Vista aérea do Cássio's Hotel na GO-070"
+                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                         loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                    <figcaption class="absolute bottom-3 left-3.5 right-14 text-white font-display font-bold text-sm">Vista Aérea &amp; Pátio</figcaption>
+                    <button type="button"
+                            data-lightbox-src="assets/img/fachada-aerea.jpg"
+                            data-lightbox-caption="Vista aérea do prédio e pátio na GO-070"
+                            aria-label="Ampliar foto: Vista Aérea e Pátio"
+                            class="lightbox-trigger absolute bottom-3 right-3 px-3 min-h-[36px] rounded-full bg-white/95 hover:bg-amber-400 text-navy-950 text-xs font-bold shadow-md transition-colors">
+                        Ampliar foto
+                    </button>
+                </figure>
+
+                <figure class="group relative rounded-2xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md">
+                    <img src="assets/img/suite-2.jpg"
+                         alt="Suíte Familiar com múltiplas camas"
+                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                         loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                    <figcaption class="absolute bottom-3 left-3.5 right-14 text-white font-display font-bold text-sm">Suíte Familiar</figcaption>
+                    <button type="button"
+                            data-lightbox-src="assets/img/suite-2.jpg"
+                            data-lightbox-caption="Suíte Familiar ampla com múltiplas camas"
+                            aria-label="Ampliar foto: Suíte Familiar"
+                            class="lightbox-trigger absolute bottom-3 right-3 px-3 min-h-[36px] rounded-full bg-white/95 hover:bg-amber-400 text-navy-950 text-xs font-bold shadow-md transition-colors">
+                        Ampliar foto
+                    </button>
+                </figure>
+
+                <figure class="group relative rounded-2xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md">
+                    <img src="assets/img/banheiro.jpg"
+                         alt="Banheiro privativo das suítes"
+                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                         loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                    <figcaption class="absolute bottom-3 left-3.5 right-14 text-white font-display font-bold text-sm">Banheiro Privativo</figcaption>
+                    <button type="button"
+                            data-lightbox-src="assets/img/banheiro.jpg"
+                            data-lightbox-caption="Banheiro privativo com bancada em granito e box de vidro"
+                            aria-label="Ampliar foto: Banheiro Privativo"
+                            class="lightbox-trigger absolute bottom-3 right-3 px-3 min-h-[36px] rounded-full bg-white/95 hover:bg-amber-400 text-navy-950 text-xs font-bold shadow-md transition-colors">
+                        Ampliar foto
+                    </button>
+                </figure>
+
+                <figure class="group relative rounded-2xl overflow-hidden bg-slate-200 aspect-[4/3] shadow-md">
+                    <img src="assets/img/cafe-mesas.jpg"
+                         alt="Salão de mesas para café da manhã"
+                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                         loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-navy-950/20 to-transparent"></div>
+                    <figcaption class="absolute bottom-3 left-3.5 right-14 text-white font-display font-bold text-sm">Salão do Café</figcaption>
+                    <button type="button"
+                            data-lightbox-src="assets/img/cafe-mesas.jpg"
+                            data-lightbox-caption="Salão com mesas para o café da manhã"
+                            aria-label="Ampliar foto: Salão do Café"
+                            class="lightbox-trigger absolute bottom-3 right-3 px-3 min-h-[36px] rounded-full bg-white/95 hover:bg-amber-400 text-navy-950 text-xs font-bold shadow-md transition-colors">
+                        Ampliar foto
+                    </button>
+                </figure>
+            </div>
+
+            <div class="mt-8 text-center">
+                <button type="button"
+                        id="toggleGalleryBtn"
+                        aria-expanded="false"
+                        class="inline-flex items-center justify-center gap-2 px-6 min-h-[48px] rounded-full bg-navy-900 hover:bg-navy-800 text-amber-400 font-display font-bold text-sm shadow-md transition-all">
+                    <span id="toggleGalleryLabel">Mostrar mais fotos</span>
+                    <svg id="toggleGalleryIcon" class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. SEÇÃO MARINHO + DOURADO: CONFIANÇA (AVALIAÇÕES GOOGLE) + SIMULADOR COMPLETO -->
+    <section class="py-16 sm:py-20 bg-navy-900 text-linen space-y-14 reveal">
+        <!-- Confiança / Avaliações Google -->
+        <div id="avaliacoes" class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="bg-navy-800/90 border border-amber-500/30 rounded-3xl p-6 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+                <div class="space-y-2 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 text-amber-400 text-xs font-bold uppercase tracking-wider">
+                        Confiança Comprovada
+                    </div>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white">
+                        Nota 4.3 no Google com mais de 133 avaliações
+                    </h2>
+                    <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+                        Hóspedes que passam por Itaberaí destacam o atendimento 24 horas, a tranquilidade para descansar na GO-070 e o café da manhã incluso.
+                    </p>
+                </div>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=C%C3%A1ssio's+Hotel+Itabera%C3%AD+GO-070+Esquina+com+Rua+C+Itabera%C3%AD+GO"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="w-full lg:w-auto shrink-0 inline-flex items-center justify-center gap-2.5 bg-amber-500 hover:bg-amber-400 text-navy-950 font-display font-extrabold text-sm sm:text-base px-6 min-h-[52px] rounded-xl shadow-lg transition-all">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                    </svg>
+                    Ver avaliações no Google
+                </a>
+            </div>
+        </div>
+
+        <!-- Simulador Completo de Reserva -->
+        <div id="simulador" class="scroll-mt-24 max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="bg-navy-950/90 border border-amber-500/30 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <div class="text-center mb-8">
                     <span class="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-500/15 text-amber-400 mb-2">
-                        Atendimento Direto & Sem Burocracia
+                        Atendimento Direto &amp; Sem Burocracia
                     </span>
-                    <h2 class="font-display font-bold text-2xl sm:text-3xl text-linen">Simulador Rápido de Reserva</h2>
-                    <p class="text-sm text-warmgray mt-1">Preencha os dados abaixo para gerar sua solicitação pronta direto no WhatsApp da recepção.</p>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white">Simulador Completo de Reserva</h2>
+                    <p class="text-sm text-slate-300 mt-1.5">Personalize sua estadia e envie a mensagem pronta direto para a recepção no WhatsApp.</p>
                 </div>
 
                 <form id="bookingForm" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
-                    <!-- Tipo de Suíte -->
                     <div>
-                        <label for="suiteType" class="block text-xs font-semibold uppercase tracking-wider text-warmgray mb-2">
+                        <label for="suiteType" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
                             Categoria da Suíte
                         </label>
-                        <select id="suiteType" class="glass-input w-full rounded-xl px-4 py-3 text-sm font-medium">
+                        <select id="suiteType" class="w-full min-h-[48px] rounded-xl bg-navy-800 border border-slate-600 px-4 text-sm font-medium text-white focus:outline-none focus:border-amber-400">
                             <option value="Suíte Individual">Suíte Individual</option>
                             <option value="Suíte Dupla (Casal)" selected>Suíte Dupla (Casal)</option>
                             <option value="Suíte Dupla (Solteiro/Twin)">Suíte Dupla (Solteiro/Twin)</option>
@@ -480,20 +863,18 @@
                         </select>
                     </div>
 
-                    <!-- Data de Check-in -->
                     <div>
-                        <label for="checkinDate" class="block text-xs font-semibold uppercase tracking-wider text-warmgray mb-2">
+                        <label for="checkinDate" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
                             Data de Check-in
                         </label>
-                        <input type="date" id="checkinDate" class="glass-input w-full rounded-xl px-4 py-3 text-sm font-medium">
+                        <input type="date" id="checkinDate" class="input-dark w-full min-h-[48px] rounded-xl bg-navy-800 border border-slate-600 px-4 text-sm font-medium text-white focus:outline-none focus:border-amber-400">
                     </div>
 
-                    <!-- Quantidade de Diárias -->
                     <div>
-                        <label for="nightsCount" class="block text-xs font-semibold uppercase tracking-wider text-warmgray mb-2">
+                        <label for="nightsCount" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
                             Diárias
                         </label>
-                        <select id="nightsCount" class="glass-input w-full rounded-xl px-4 py-3 text-sm font-medium">
+                        <select id="nightsCount" class="w-full min-h-[48px] rounded-xl bg-navy-800 border border-slate-600 px-4 text-sm font-medium text-white focus:outline-none focus:border-amber-400">
                             <option value="1 diária" selected>1 Diária</option>
                             <option value="2 diárias">2 Diárias</option>
                             <option value="3 diárias">3 Diárias</option>
@@ -501,12 +882,11 @@
                         </select>
                     </div>
 
-                    <!-- Número de Hóspedes -->
                     <div>
-                        <label for="guestsCount" class="block text-xs font-semibold uppercase tracking-wider text-warmgray mb-2">
+                        <label for="guestsCount" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
                             Nº de Hóspedes
                         </label>
-                        <select id="guestsCount" class="glass-input w-full rounded-xl px-4 py-3 text-sm font-medium">
+                        <select id="guestsCount" class="w-full min-h-[48px] rounded-xl bg-navy-800 border border-slate-600 px-4 text-sm font-medium text-white focus:outline-none focus:border-amber-400">
                             <option value="1 adulto">1 Hóspede</option>
                             <option value="2 adultos" selected>2 Hóspedes</option>
                             <option value="3 hóspedes">3 Hóspedes</option>
@@ -516,14 +896,14 @@
                 </form>
 
                 <!-- Live Preview of Generated WhatsApp Message -->
-                <div class="glass-card rounded-2xl p-4 mb-5 border border-linen/10">
-                    <div class="flex items-center justify-between mb-1.5">
-                        <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Prévia da mensagem para a recepção:</span>
-                        <button type="button" id="copyMsgBtn" class="text-xs text-warmgray hover:text-linen underline transition-colors">
+                <div class="rounded-2xl bg-navy-800/80 border border-white/10 p-4 mb-6">
+                    <div class="flex items-center justify-between gap-2 mb-2">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Prévia da mensagem para a recepção:</span>
+                        <button type="button" id="copyMsgBtn" class="text-xs font-semibold text-slate-300 hover:text-white underline min-h-[36px] px-2">
                             Copiar texto
                         </button>
                     </div>
-                    <p id="messagePreview" class="text-xs sm:text-sm text-linen/90 italic leading-relaxed"></p>
+                    <p id="messagePreview" class="text-xs sm:text-sm text-slate-200 italic leading-relaxed"></p>
                 </div>
 
                 <!-- Dynamic WhatsApp Submit Link -->
@@ -531,131 +911,256 @@
                    href="https://wa.me/5562996856067"
                    target="_blank"
                    rel="noopener noreferrer"
-                   class="w-full flex items-center justify-center gap-3 bg-whatsapp-500 hover:bg-whatsapp-600 text-navy-950 font-display font-extrabold text-base sm:text-lg py-4 px-6 rounded-2xl shadow-lg shadow-whatsapp-500/25 transition-all duration-200 hover:scale-[1.01] active:scale-[0.99]">
-                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                   class="w-full min-h-[54px] flex items-center justify-center gap-3 bg-whatsapp-500 hover:bg-whatsapp-600 text-navy-950 font-display font-extrabold text-base sm:text-lg px-6 rounded-2xl shadow-lg shadow-whatsapp-500/25 transition-all hover:scale-[1.01] active:scale-[0.99]">
+                    <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
                     </svg>
                     Enviar Consulta Agora no WhatsApp
                 </a>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- 5. LOCALIZAÇÃO, CONTATO & REDES SOCIAIS -->
-        <footer id="localizacao" class="glass-panel rounded-3xl p-6 sm:p-8 space-y-6 reveal">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
-                <!-- Address & Phone Details -->
-                <div class="space-y-4">
+    <!-- 8. SEÇÃO CLARA: LOCALIZAÇÃO VISUAL (FACHADA + MINI-MAPA + COPIAR ENDEREÇO + COMO CHEGAR) -->
+    <section id="localizacao" class="py-16 sm:py-20 bg-linen reveal">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- Left: Address, Copy, Phone & Como Chegar -->
+                <div class="lg:col-span-5 space-y-5">
                     <div>
-                        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Localização Estratégica</span>
-                        <h2 class="font-display font-bold text-2xl text-linen mt-0.5">Onde Estamos</h2>
+                        <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Localização Estratégica</span>
+                        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-navy-900 mt-1">Onde Estamos</h2>
+                        <p class="text-sm text-slate-600 mt-2">
+                            Acesso direto pela rodovia GO-070 em Itaberaí–GO, fácil de localizar na entrada da cidade.
+                        </p>
                     </div>
 
-                    <div class="space-y-3 text-sm text-linen/90">
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 space-y-4 shadow-sm">
                         <div class="flex items-start gap-3">
-                            <svg class="w-5 h-5 text-amber-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <svg class="w-5 h-5 text-amber-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                             </svg>
                             <div>
-                                <p class="leading-relaxed">
+                                <p class="text-sm text-navy-900 leading-relaxed">
                                     <strong>Endereço:</strong> GO-070, Esquina com Rua C, Quadra 01, Lote 01, Itaberaí – GO
                                 </p>
-                                <button type="button" id="copyAddressBtn" class="mt-1 text-xs text-amber-400 hover:underline font-medium">
+                                <button type="button" id="copyAddressBtn" class="mt-1.5 inline-flex items-center gap-1.5 text-xs font-bold text-amber-700 hover:text-amber-600 underline underline-offset-2 min-h-[36px]">
                                     Copiar endereço
                                 </button>
                             </div>
                         </div>
 
-                        <div class="flex items-center gap-3">
-                            <svg class="w-5 h-5 text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <div class="flex items-center gap-3 text-sm text-navy-900">
+                            <svg class="w-5 h-5 text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                             </svg>
                             <p>
-                                <strong>Telefone / WhatsApp:</strong> 
-                                <a href="https://wa.me/5562996856067" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline font-semibold">(62) 99685-6067</a>
+                                <strong>Telefone / WhatsApp:</strong>
+                                <a href="https://wa.me/5562996856067" target="_blank" rel="noopener noreferrer" class="text-emerald-700 hover:underline font-bold">(62) 99685-6067</a>
                             </p>
                         </div>
 
-                        <div class="flex items-center gap-3">
-                            <svg class="w-5 h-5 text-amber-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <div class="flex items-center gap-3 text-sm text-navy-900">
+                            <svg class="w-5 h-5 text-amber-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                             </svg>
-                            <p><strong>Funcionamento:</strong> Segunda a Domingo — 24 horas</p>
+                            <p><strong>Atendimento:</strong> Segunda a Domingo — 24 horas</p>
                         </div>
                     </div>
-                </div>
 
-                <!-- Map Action & Social Links -->
-                <div class="space-y-3">
-                    <!-- Google Maps Button -->
-                    <a href="https://www.google.com/maps/search/?api=1&query=C%C3%A1ssio's+Hotel+Itabera%C3%AD+GO-070+Esquina+com+Rua+C+Itabera%C3%AD+GO" 
-                       target="_blank" 
+                    <a href="https://www.google.com/maps/search/?api=1&query=C%C3%A1ssio's+Hotel+Itabera%C3%AD+GO-070+Esquina+com+Rua+C+Itabera%C3%AD+GO"
+                       target="_blank"
                        rel="noopener noreferrer"
-                       class="w-full py-4 px-5 rounded-2xl bg-amber-500 hover:bg-amber-600 text-navy-950 font-display font-bold text-base flex items-center justify-center gap-2.5 shadow-lg shadow-amber-500/20 transition-all hover:scale-[1.01]">
-                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                       class="w-full min-h-[52px] px-6 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-display font-extrabold text-base flex items-center justify-center gap-2.5 shadow-lg shadow-amber-500/20 transition-all">
+                        <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                             <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                         </svg>
                         Como Chegar (Abrir Google Maps)
                     </a>
+                </div>
 
-                    <!-- Social Media Row -->
-                    <div class="grid grid-cols-2 gap-3">
-                        <a href="https://www.instagram.com/cassioshotelitaberai/" 
-                           target="_blank" 
-                           rel="noopener noreferrer"
-                           class="glass-card py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 text-sm font-semibold text-linen hover:text-amber-400">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-                            </svg>
-                            Instagram
-                        </a>
-
-                        <a href="https://www.facebook.com/people/Cassios-Hotel-Itaberai/100087568930781/" 
-                           target="_blank" 
-                           rel="noopener noreferrer"
-                           class="glass-card py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 text-sm font-semibold text-linen hover:text-amber-400">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/>
-                            </svg>
-                            Facebook
-                        </a>
+                <!-- Right: Facade Reference Photo + Visual Mini-Map Card -->
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-md flex flex-col">
+                        <div class="relative h-64 sm:h-72">
+                            <img src="assets/img/fachada-frontal.jpg"
+                                 alt="Fachada de referência do Cássio's Hotel na GO-070"
+                                 class="w-full h-full object-cover"
+                                 loading="lazy">
+                        </div>
+                        <div class="p-3.5 text-xs text-slate-600 font-medium bg-white">
+                            Fachada na GO-070, esquina com Rua C — fácil visualização na chegada.
+                        </div>
                     </div>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=C%C3%A1ssio's+Hotel+Itabera%C3%AD+GO-070+Esquina+com+Rua+C+Itabera%C3%AD+GO"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="group rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-md hover:shadow-xl transition-all flex flex-col">
+                        <div class="relative h-64 sm:h-72 bg-navy-900 overflow-hidden">
+                            <img src="assets/img/fachada-aerea.jpg"
+                                 alt="Vista aérea da localização do Cássio's Hotel na GO-070, Itaberaí"
+                                 class="w-full h-full object-cover opacity-55 group-hover:scale-105 transition-transform duration-500"
+                                 loading="lazy">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-900/50 to-navy-950/40"></div>
+                            <!-- Schematic Intersection Pin -->
+                            <div class="absolute inset-0 flex flex-col items-center justify-center p-4 text-center">
+                                <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-amber-500 text-navy-950 shadow-xl mb-2.5 group-hover:scale-110 transition-transform">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    </svg>
+                                </span>
+                                <span class="font-display font-extrabold text-sm text-white">Cássio's Hotel Itaberaí</span>
+                                <span class="text-xs text-amber-300 font-semibold mt-0.5">GO-070 × Rua C • Qd. 01, Lt. 01</span>
+                                <span class="mt-3 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/95 text-navy-950 text-xs font-bold shadow">
+                                    Abrir no Google Maps →
+                                </span>
+                            </div>
+                        </div>
+                        <div class="p-3.5 text-xs text-slate-600 font-medium bg-white">
+                            Localização na rodovia GO-070 • Itaberaí, Goiás.
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. RODAPÉ COMPLETO SEM INVENTAR CNPJ OU SELOS -->
+    <footer class="bg-navy-950 text-slate-300 pt-14 pb-24 sm:pb-10 border-t border-amber-500/20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/10">
+                <!-- Col 1: Brand -->
+                <div class="md:col-span-5 space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-navy-800 border border-amber-500/40 flex items-center justify-center">
+                            <span class="font-display font-extrabold text-sm text-amber-400">CH</span>
+                        </div>
+                        <div>
+                            <span class="block font-display font-bold text-lg text-white">Cássio's Hotel Itaberaí</span>
+                            <span class="block text-xs text-amber-400">Recepção 24h • GO-070</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
+                        Hospedagem confortável, tranquila e prática em Itaberaí–GO, com café da manhã incluso, ar-condicionado e Wi-Fi.
+                    </p>
+                </div>
+
+                <!-- Col 2: Navigation -->
+                <div class="md:col-span-3 space-y-3">
+                    <h3 class="font-display font-bold text-sm uppercase tracking-wider text-amber-400">Navegação</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#suites" class="hover:text-amber-400 transition-colors">Suítes</a></li>
+                        <li><a href="#comodidades" class="hover:text-amber-400 transition-colors">Comodidades</a></li>
+                        <li><a href="#galeria" class="hover:text-amber-400 transition-colors">Galeria de Fotos</a></li>
+                        <li><a href="#simulador" class="hover:text-amber-400 transition-colors">Simulador de Reserva</a></li>
+                        <li><a href="#localizacao" class="hover:text-amber-400 transition-colors">Localização</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact & Social -->
+                <div class="md:col-span-4 space-y-3">
+                    <h3 class="font-display font-bold text-sm uppercase tracking-wider text-amber-400">Contato &amp; Redes</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li>
+                            <a href="https://wa.me/5562996856067" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition-colors">
+                                WhatsApp: (62) 99685-6067
+                            </a>
+                        </li>
+                        <li class="text-slate-400">GO-070, Esq. Rua C, Qd. 01, Lt. 01 — Itaberaí/GO</li>
+                        <li class="pt-1 flex items-center gap-3">
+                            <a href="https://www.instagram.com/cassioshotelitaberai/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-navy-800 hover:bg-navy-700 text-xs font-semibold text-white transition-colors">
+                                Instagram
+                            </a>
+                            <a href="https://www.facebook.com/people/Cassios-Hotel-Itaberai/100087568930781/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-navy-800 hover:bg-navy-700 text-xs font-semibold text-white transition-colors">
+                                Facebook
+                            </a>
+                        </li>
+                    </ul>
                 </div>
             </div>
 
-            <!-- Copyright & Brand Closing -->
-            <div class="pt-5 border-t border-linen/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-warmgray text-center sm:text-left">
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400 text-center sm:text-left">
                 <p>© <span id="currentYear"></span> Cássio's Hotel Itaberaí. Todos os direitos reservados.</p>
-                <p class="text-linen/70">Seja a trabalho ou a passeio, sinta-se em casa.</p>
+                <p>Seja a trabalho ou a passeio, sinta-se em casa.</p>
             </div>
-        </footer>
-    </div>
+        </div>
+    </footer>
 
-    <!-- Floating Quick-Action WhatsApp Button (Mobile & Desktop) -->
-    <a href="https://wa.me/5562996856067?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20C%C3%A1ssio's%20Hotel%20Itabera%C3%AD%20e%20gostaria%20de%20informa%C3%A7%C3%B5es."
+    <!-- Floating Quick-Action WhatsApp Button -->
+    <a id="floatingWhatsappBtn"
+       href="https://wa.me/5562996856067?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20C%C3%A1ssio's%20Hotel%20Itabera%C3%AD%20e%20gostaria%20de%20informa%C3%A7%C3%B5es."
        target="_blank"
        rel="noopener noreferrer"
        aria-label="Falar no WhatsApp"
-       class="group fixed bottom-5 right-5 z-50 bg-whatsapp-500 hover:bg-whatsapp-600 text-navy-950 p-4 rounded-full shadow-2xl shadow-whatsapp-500/40 transition-all duration-200 hover:scale-110 active:scale-95 flex items-center justify-center">
-        <span class="hidden sm:block absolute right-full mr-3 px-3 py-1.5 rounded-xl glass-panel text-xs font-semibold text-linen whitespace-nowrap opacity-0 translate-x-2 pointer-events-none group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200">
+       class="group fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 bg-whatsapp-500 hover:bg-whatsapp-600 text-navy-950 w-14 h-14 rounded-full shadow-2xl shadow-whatsapp-500/40 transition-all duration-200 hover:scale-110 active:scale-95 flex items-center justify-center">
+        <span class="hidden md:block absolute right-full mr-3 px-3 py-1.5 rounded-xl bg-navy-900 border border-white/10 text-xs font-semibold text-white whitespace-nowrap opacity-0 translate-x-2 pointer-events-none group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200 shadow-lg">
             Recepção 24h no WhatsApp
         </span>
-        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+        <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
         </svg>
     </a>
 
-    <!-- Toast Notification for Clipboard Copy -->
-    <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 glass-panel px-4 py-2.5 rounded-full text-xs font-semibold text-amber-300 border border-amber-500/40 opacity-0 pointer-events-none transition-opacity duration-300">
-        Mensagem copiada para a área de transferência!
+    <!-- Lightbox Modal for Real Photos -->
+    <div id="lightboxModal" role="dialog" aria-modal="true" aria-label="Visualização ampliada da foto" class="hidden fixed inset-0 z-50 bg-navy-950/95 backdrop-blur-sm flex items-center justify-center p-4">
+        <button type="button" id="lightboxClose" aria-label="Fechar foto ampliada" class="absolute top-4 right-4 w-12 h-12 rounded-full bg-white/10 hover:bg-amber-500 text-white hover:text-navy-950 flex items-center justify-center transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <div class="max-w-4xl w-full flex flex-col items-center gap-3">
+            <img id="lightboxImage" src="" alt="" class="max-h-[78vh] w-auto rounded-2xl shadow-2xl object-contain">
+            <p id="lightboxCaption" class="text-sm sm:text-base font-medium text-white text-center"></p>
+        </div>
     </div>
 
-    <!-- Interactive Logic for Booking Simulator & Animations -->
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-navy-900 border border-amber-500/40 px-4 py-2.5 rounded-full text-xs font-semibold text-amber-300 shadow-xl opacity-0 pointer-events-none transition-opacity duration-300">
+        Copiado para a área de transferência!
+    </div>
+
+    <!-- Interactive Logic -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            // Set current year in footer
             document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+            const PHONE_NUMBER = '5562996856067';
+            const HOTEL_ADDRESS = "GO-070, Esquina com Rua C, Quadra 01, Lote 01, Itaberaí – GO";
+
+            // Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileNav = document.getElementById('mobileNav');
+            const menuIconOpen = document.getElementById('menuIconOpen');
+            const menuIconClose = document.getElementById('menuIconClose');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                const isOpen = !mobileNav.classList.contains('hidden');
+                mobileNav.classList.toggle('hidden', isOpen);
+                menuIconOpen.classList.toggle('hidden', !isOpen);
+                menuIconClose.classList.toggle('hidden', isOpen);
+                mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
+            });
+
+            document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+                link.addEventListener('click', () => {
+                    mobileNav.classList.add('hidden');
+                    menuIconOpen.classList.remove('hidden');
+                    menuIconClose.classList.add('hidden');
+                    mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                });
+            });
+
+            // Sync Quick Bar & Full Simulator
+            const quickSuite = document.getElementById('quickSuite');
+            const quickCheckin = document.getElementById('quickCheckin');
+            const quickNights = document.getElementById('quickNights');
+            const quickGuests = document.getElementById('quickGuests');
+            const quickWhatsappBtn = document.getElementById('quickWhatsappBtn');
 
             const suiteSelect = document.getElementById('suiteType');
             const checkinInput = document.getElementById('checkinDate');
@@ -663,15 +1168,7 @@
             const guestsSelect = document.getElementById('guestsCount');
             const messagePreview = document.getElementById('messagePreview');
             const whatsappBtn = document.getElementById('dynamicWhatsappBtn');
-            const copyBtn = document.getElementById('copyMsgBtn');
-            const copyAddressBtn = document.getElementById('copyAddressBtn');
-            const toast = document.getElementById('toast');
 
-            const PHONE_NUMBER = '5562996856067';
-            const HOTEL_ADDRESS = "GO-070, Esquina com Rua C, Quadra 01, Lote 01, Itaberaí – GO";
-            let toastTimer = null;
-
-            // Set default date to today in YYYY-MM-DD format
             const today = new Date();
             const yyyy = today.getFullYear();
             const mm = String(today.getMonth() + 1).padStart(2, '0');
@@ -679,27 +1176,127 @@
             const todayStr = `${yyyy}-${mm}-${dd}`;
             checkinInput.value = todayStr;
             checkinInput.min = todayStr;
+            quickCheckin.value = todayStr;
+            quickCheckin.min = todayStr;
 
             function formatBrazilianDate(isoDate) {
                 if (!isoDate) return 'a definir';
                 const parts = isoDate.split('-');
-                if (parts.length !== 3) return isoDate;
-                return `${parts[2]}/${parts[1]}/${parts[0]}`;
+                return parts.length === 3 ? `${parts[2]}/${parts[1]}/${parts[0]}` : isoDate;
             }
 
-            function buildBookingMessage() {
-                const suite = suiteSelect.value;
-                const formattedDate = formatBrazilianDate(checkinInput.value);
-                const nights = nightsSelect.value;
-                const guests = guestsSelect.value;
+            function buildBookingMessage(suite, dateVal, nights, guests) {
+                const formattedDate = formatBrazilianDate(dateVal);
                 return `Olá! Gostaria de consultar disponibilidade e valores de diária no Cássio's Hotel Itaberaí:\n• Acomodação: ${suite}\n• Check-in: ${formattedDate}\n• Estadia: ${nights}\n• Hóspedes: ${guests}`;
             }
 
-            function updateBookingSimulator() {
-                const rawMessage = buildBookingMessage();
-                messagePreview.textContent = `"${rawMessage.replace(/\n/g, ' ')}"`;
-                whatsappBtn.href = `https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(rawMessage)}`;
+            function refreshLinksFromSimulator() {
+                const rawMsg = buildBookingMessage(suiteSelect.value, checkinInput.value, nightsSelect.value, guestsCount.value);
+                messagePreview.textContent = `"${rawMsg.replace(/\n/g, ' ')}"`;
+                const url = `https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(rawMsg)}`;
+                whatsappBtn.href = url;
+                quickWhatsappBtn.href = url;
             }
+
+            function syncFromQuickBar() {
+                suiteSelect.value = quickSuite.value;
+                checkinInput.value = quickCheckin.value;
+                nightsSelect.value = quickNights.value;
+                guestsSelect.value = quickGuests.value;
+                refreshLinksFromSimulator();
+            }
+
+            function syncFromSimulator() {
+                quickSuite.value = suiteSelect.value;
+                quickCheckin.value = checkinInput.value;
+                quickNights.value = nightsSelect.value;
+                quickGuests.value = guestsSelect.value;
+                refreshLinksFromSimulator();
+            }
+
+            [quickSuite, quickCheckin, quickNights, quickGuests].forEach((el) => {
+                el.addEventListener('change', syncFromQuickBar);
+            });
+
+            [suiteSelect, checkinInput, nightsSelect, guestsSelect].forEach((el) => {
+                el.addEventListener('change', syncFromSimulator);
+            });
+
+            // "Consultar disponibilidade" button per suite
+            document.querySelectorAll('.consult-availability-btn').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const suiteName = btn.getAttribute('data-select-suite');
+                    if (suiteName) {
+                        suiteSelect.value = suiteName;
+                        syncFromSimulator();
+                    }
+                    document.getElementById('simulador').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                });
+            });
+
+            // Expandable "Ver detalhes" per suite
+            document.querySelectorAll('.toggle-details-btn').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const details = btn.nextElementSibling;
+                    const chevron = btn.querySelector('.chevron-icon');
+                    const isOpen = details.classList.toggle('is-open');
+                    btn.setAttribute('aria-expanded', String(isOpen));
+                    if (chevron) {
+                        chevron.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
+                    }
+                });
+            });
+
+            // Gallery "Mostrar mais fotos"
+            const toggleGalleryBtn = document.getElementById('toggleGalleryBtn');
+            const morePhotosGrid = document.getElementById('morePhotosGrid');
+            const toggleGalleryLabel = document.getElementById('toggleGalleryLabel');
+            const toggleGalleryIcon = document.getElementById('toggleGalleryIcon');
+
+            toggleGalleryBtn.addEventListener('click', () => {
+                const isHidden = morePhotosGrid.classList.contains('hidden');
+                morePhotosGrid.classList.toggle('hidden', !isHidden);
+                morePhotosGrid.classList.toggle('grid', isHidden);
+                toggleGalleryBtn.setAttribute('aria-expanded', String(isHidden));
+                toggleGalleryLabel.textContent = isHidden ? 'Mostrar menos fotos' : 'Mostrar mais fotos';
+                toggleGalleryIcon.style.transform = isHidden ? 'rotate(180deg)' : 'rotate(0deg)';
+            });
+
+            // Lightbox ("Ampliar foto")
+            const lightboxModal = document.getElementById('lightboxModal');
+            const lightboxImage = document.getElementById('lightboxImage');
+            const lightboxCaption = document.getElementById('lightboxCaption');
+            const lightboxClose = document.getElementById('lightboxClose');
+
+            function closeLightbox() {
+                lightboxModal.classList.add('hidden');
+                lightboxImage.src = '';
+            }
+
+            document.querySelectorAll('.lightbox-trigger').forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const src = btn.getAttribute('data-lightbox-src');
+                    const caption = btn.getAttribute('data-lightbox-caption') || '';
+                    lightboxImage.src = src;
+                    lightboxImage.alt = caption;
+                    lightboxCaption.textContent = caption;
+                    lightboxModal.classList.remove('hidden');
+                });
+            });
+
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightboxModal.addEventListener('click', (e) => {
+                if (e.target === lightboxModal) closeLightbox();
+            });
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && !lightboxModal.classList.contains('hidden')) {
+                    closeLightbox();
+                }
+            });
+
+            // Clipboard & Toast
+            const toast = document.getElementById('toast');
+            let toastTimer = null;
 
             function showToast(message) {
                 toast.textContent = message;
@@ -713,15 +1310,15 @@
                     if (navigator.clipboard && window.isSecureContext) {
                         await navigator.clipboard.writeText(text);
                     } else {
-                        const tempTextArea = document.createElement('textarea');
-                        tempTextArea.value = text;
-                        tempTextArea.setAttribute('readonly', '');
-                        tempTextArea.style.position = 'fixed';
-                        tempTextArea.style.opacity = '0';
-                        document.body.appendChild(tempTextArea);
-                        tempTextArea.select();
+                        const temp = document.createElement('textarea');
+                        temp.value = text;
+                        temp.setAttribute('readonly', '');
+                        temp.style.position = 'fixed';
+                        temp.style.opacity = '0';
+                        document.body.appendChild(temp);
+                        temp.select();
                         document.execCommand('copy');
-                        document.body.removeChild(tempTextArea);
+                        document.body.removeChild(temp);
                     }
                     showToast(successMessage);
                 } catch (err) {
@@ -729,21 +1326,16 @@
                 }
             }
 
-            // Event listeners for real-time updates
-            suiteSelect.addEventListener('change', updateBookingSimulator);
-            checkinInput.addEventListener('change', updateBookingSimulator);
-            nightsSelect.addEventListener('change', updateBookingSimulator);
-            guestsSelect.addEventListener('change', updateBookingSimulator);
-
-            copyBtn.addEventListener('click', () => {
-                copyToClipboard(buildBookingMessage(), 'Mensagem copiada para a área de transferência!');
+            document.getElementById('copyMsgBtn').addEventListener('click', () => {
+                const rawMsg = buildBookingMessage(suiteSelect.value, checkinInput.value, nightsSelect.value, guestsSelect.value);
+                copyToClipboard(rawMsg, 'Mensagem copiada para a área de transferência!');
             });
 
-            copyAddressBtn.addEventListener('click', () => {
+            document.getElementById('copyAddressBtn').addEventListener('click', () => {
                 copyToClipboard(HOTEL_ADDRESS, 'Endereço copiado para a área de transferência!');
             });
 
-            // Scroll reveal animations
+            // Scroll Reveal
             const revealEls = document.querySelectorAll('.reveal');
             if ('IntersectionObserver' in window) {
                 const observer = new IntersectionObserver((entries, obs) => {
@@ -753,14 +1345,33 @@
                             obs.unobserve(entry.target);
                         }
                     });
-                }, { threshold: 0.12 });
+                }, { threshold: 0.08 });
                 revealEls.forEach((el) => observer.observe(el));
+
+                // Hide floating WhatsApp button when primary WhatsApp CTAs are visible on screen (prevents CTA overlap on mobile)
+                const floatingBtn = document.getElementById('floatingWhatsappBtn');
+                const ctaTargets = [document.getElementById('heroWhatsappWrap'), document.getElementById('dynamicWhatsappBtn')].filter(Boolean);
+                const visibleCtas = new Set();
+                if (floatingBtn && ctaTargets.length) {
+                    const ctaObserver = new IntersectionObserver((entries) => {
+                        entries.forEach((entry) => {
+                            if (entry.isIntersecting) {
+                                visibleCtas.add(entry.target);
+                            } else {
+                                visibleCtas.delete(entry.target);
+                            }
+                        });
+                        const hideFloating = visibleCtas.size > 0;
+                        floatingBtn.classList.toggle('opacity-0', hideFloating);
+                        floatingBtn.classList.toggle('pointer-events-none', hideFloating);
+                    }, { threshold: 0.2 });
+                    ctaTargets.forEach((el) => ctaObserver.observe(el));
+                }
             } else {
                 revealEls.forEach((el) => el.classList.add('is-visible'));
             }
 
-            // Initial run
-            updateBookingSimulator();
+            refreshLinksFromSimulator();
         });
     </script>
 </body>
