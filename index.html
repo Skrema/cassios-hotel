@@ -81,47 +81,6 @@
     }
     </script>
 
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "Como faço para consultar disponibilidade e valores?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "O atendimento é feito diretamente pelo WhatsApp (62) 99685-6067. Você pode escolher entrada, saída e número de hóspedes no topo da página para enviar a mensagem pronta."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Quais são as categorias de suíte?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "O hotel oferece Suíte Casal, Suíte Individual, Suíte Duplo, Suíte Triplo e Suíte Familiar."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "As fotos do site são reais?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "Sim, as fotos apresentadas nos cards das suítes e na galeria são registros reais do Cássio's Hotel Itaberaí."
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "Onde encontro as avaliações do hotel?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "O hotel conta com 134 avaliações respondidas no Google. O link direto para a ficha no Google Maps está disponível na seção Avaliações desta página."
-                }
-            }
-        ]
-    }
-    </script>
-
     <!-- Preload hero image for faster LCP -->
     <link rel="preload" as="image" href="assets/img/fachada-aerea.jpg" fetchpriority="high">
 
@@ -249,7 +208,7 @@
             touch-action: manipulation;
         }
 
-        #quartos, #comodidades, #galeria, #avaliacoes, #faq {
+        #quartos, #comodidades, #galeria, #avaliacoes {
             content-visibility: auto;
             contain-intrinsic-size: auto 600px;
         }
@@ -294,7 +253,6 @@
                 <a href="#comodidades" class="desktop-nav-link hover:text-gold-800 dark:hover:text-gold-400 transition-colors py-2 border-b-2 border-transparent">Comodidades</a>
                 <a href="#galeria" class="desktop-nav-link hover:text-gold-800 dark:hover:text-gold-400 transition-colors py-2 border-b-2 border-transparent">Fotos</a>
                 <a href="#localizacao" class="desktop-nav-link hover:text-gold-800 dark:hover:text-gold-400 transition-colors py-2 border-b-2 border-transparent">Localização</a>
-                <a href="#faq" class="desktop-nav-link hover:text-gold-800 dark:hover:text-gold-400 transition-colors py-2 border-b-2 border-transparent">Dúvidas</a>
             </nav>
 
             <!-- Theme Toggle + WhatsApp Header CTA + Mobile Menu -->
@@ -347,7 +305,6 @@
             <a href="#comodidades" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-900 dark:text-white hover:bg-cream-100 dark:hover:bg-obsidian-800 hover:text-gold-800 dark:hover:text-gold-400 transition-colors">Comodidades</a>
             <a href="#galeria" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-900 dark:text-white hover:bg-cream-100 dark:hover:bg-obsidian-800 hover:text-gold-800 dark:hover:text-gold-400 transition-colors">Fotos Reais</a>
             <a href="#localizacao" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-900 dark:text-white hover:bg-cream-100 dark:hover:bg-obsidian-800 hover:text-gold-800 dark:hover:text-gold-400 transition-colors">Localização</a>
-            <a href="#faq" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-zinc-900 dark:text-white hover:bg-cream-100 dark:hover:bg-obsidian-800 hover:text-gold-800 dark:hover:text-gold-400 transition-colors">Dúvidas Frequentes</a>
         </nav>
     </header>
 
@@ -469,8 +426,6 @@
                 <a href="#galeria" class="hover:text-gold-300 transition-colors">Fotos</a>
                 <span aria-hidden="true" class="text-zinc-500">›</span>
                 <a href="#localizacao" class="hover:text-gold-300 transition-colors py-1.5 inline-flex items-center">Localização</a>
-                <span aria-hidden="true" class="text-zinc-500">›</span>
-                <a href="#faq" class="hover:text-gold-300 transition-colors py-1.5 inline-flex items-center">Dúvidas</a>
             </nav>
         </div>
     </section>
@@ -1053,69 +1008,6 @@
             </div>
         </div>
     </section>
-
-    <!-- 6.5. PERGUNTAS FREQUENTES (SOMENTE DADOS REAIS DO HOTEL) -->
-    <section id="faq" class="scroll-mt-20 py-14 sm:py-20 bg-cream-50 dark:bg-obsidian-900 border-t border-gold-600/20 dark:border-gold-500/15 transition-colors reveal">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6">
-            <div class="mb-8">
-                <span class="text-xs font-bold uppercase tracking-widest text-gold-800 dark:text-gold-400">Tire suas Dúvidas</span>
-                <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-zinc-900 dark:text-white mt-1">Perguntas Frequentes</h2>
-                <p class="text-sm text-zinc-700 dark:text-zinc-300 mt-2">Respostas diretas sobre hospedagem e atendimento no Cássio's Hotel Itaberaí.</p>
-            </div>
-
-            <div class="space-y-3">
-                <details class="group bg-white dark:bg-obsidian-800 border border-gold-600/25 dark:border-gold-500/25 rounded-2xl overflow-hidden shadow-sm dark:shadow-none">
-                    <summary class="cursor-pointer list-none px-5 py-4 min-h-[52px] flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-zinc-900 dark:text-white hover:text-gold-800 dark:hover:text-gold-300 transition-colors">
-                        <span>Como faço para consultar disponibilidade e valores?</span>
-                        <span class="text-gold-800 dark:text-gold-400 text-lg leading-none transition-transform group-open:rotate-45" aria-hidden="true">+</span>
-                    </summary>
-                    <div class="px-5 pb-4 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed border-t border-zinc-100 dark:border-white/5 pt-3">
-                        O atendimento é feito diretamente pelo WhatsApp <a href="https://wa.me/5562996856067" target="_blank" rel="noopener noreferrer" class="font-bold text-emerald-700 dark:text-whatsapp-500 hover:underline">(62) 99685-6067</a>. Use a busca de entrada, saída e hóspedes no topo da página para enviar a mensagem pronta.
-                    </div>
-                </details>
-
-                <details class="group bg-white dark:bg-obsidian-800 border border-gold-600/25 dark:border-gold-500/25 rounded-2xl overflow-hidden shadow-sm dark:shadow-none">
-                    <summary class="cursor-pointer list-none px-5 py-4 min-h-[52px] flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-zinc-900 dark:text-white hover:text-gold-800 dark:hover:text-gold-300 transition-colors">
-                        <span>Quais são as categorias de suíte?</span>
-                        <span class="text-gold-800 dark:text-gold-400 text-lg leading-none transition-transform group-open:rotate-45" aria-hidden="true">+</span>
-                    </summary>
-                    <div class="px-5 pb-4 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed border-t border-zinc-100 dark:border-white/5 pt-3">
-                        Suíte Casal, Suíte Individual, Suíte Duplo, Suíte Triplo e Suíte Familiar.
-                    </div>
-                </details>
-
-                <details class="group bg-white dark:bg-obsidian-800 border border-gold-600/25 dark:border-gold-500/25 rounded-2xl overflow-hidden shadow-sm dark:shadow-none">
-                    <summary class="cursor-pointer list-none px-5 py-4 min-h-[52px] flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-zinc-900 dark:text-white hover:text-gold-800 dark:hover:text-gold-300 transition-colors">
-                        <span>Qual é o horário do café da manhã?</span>
-                        <span class="text-gold-800 dark:text-gold-400 text-lg leading-none transition-transform group-open:rotate-45" aria-hidden="true">+</span>
-                    </summary>
-                    <div class="px-5 pb-4 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed border-t border-zinc-100 dark:border-white/5 pt-3">
-                        O café da manhã é servido das 6h às 9h.
-                    </div>
-                </details>
-
-                <details class="group bg-white dark:bg-obsidian-800 border border-gold-600/25 dark:border-gold-500/25 rounded-2xl overflow-hidden shadow-sm dark:shadow-none">
-                    <summary class="cursor-pointer list-none px-5 py-4 min-h-[52px] flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-zinc-900 dark:text-white hover:text-gold-800 dark:hover:text-gold-300 transition-colors">
-                        <span>As fotos do site são reais?</span>
-                        <span class="text-gold-800 dark:text-gold-400 text-lg leading-none transition-transform group-open:rotate-45" aria-hidden="true">+</span>
-                    </summary>
-                    <div class="px-5 pb-4 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed border-t border-zinc-100 dark:border-white/5 pt-3">
-                        Sim, as fotos exibidas nos cards das suítes e na galeria são registros reais do Cássio's Hotel Itaberaí.
-                    </div>
-                </details>
-
-                <details class="group bg-white dark:bg-obsidian-800 border border-gold-600/25 dark:border-gold-500/25 rounded-2xl overflow-hidden shadow-sm dark:shadow-none">
-                    <summary class="cursor-pointer list-none px-5 py-4 min-h-[52px] flex items-center justify-between gap-4 font-display font-bold text-sm sm:text-base text-zinc-900 dark:text-white hover:text-gold-800 dark:hover:text-gold-300 transition-colors">
-                        <span>Onde encontro as avaliações do hotel?</span>
-                        <span class="text-gold-800 dark:text-gold-400 text-lg leading-none transition-transform group-open:rotate-45" aria-hidden="true">+</span>
-                    </summary>
-                    <div class="px-5 pb-4 text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed border-t border-zinc-100 dark:border-white/5 pt-3">
-                        O hotel conta com 134 avaliações respondidas no Google. Você pode acessá-las pelo botão na seção de avaliações desta página.
-                    </div>
-                </details>
-            </div>
-        </div>
-    </section>
     </main>
 
     <!-- 7. RODAPÉ (SÓ WHATSAPP) -->
@@ -1149,7 +1041,6 @@
                         <li><a href="#comodidades" class="hover:text-gold-400 transition-colors">Comodidades</a></li>
                         <li><a href="#galeria" class="hover:text-gold-400 transition-colors">Fotos Reais</a></li>
                         <li><a href="#localizacao" class="hover:text-gold-400 transition-colors py-1 inline-block">Localização</a></li>
-                        <li><a href="#faq" class="hover:text-gold-400 transition-colors py-1 inline-block">Perguntas Frequentes</a></li>
                     </ul>
                 </div>
 
